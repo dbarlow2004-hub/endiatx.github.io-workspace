@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:21:28.951522+00:00",
+ "updated": "2026-12-02T09:25:23.107444+00:00",
  "videos": [
   {
    "id": "KrmXrao8zdE",
@@ -34,6 +34,20 @@
    "title": "Gas Ads Have Changed, Man",
    "channel": "Climate Town",
    "handle": "ClimateTown",
+   "kind": "explainer"
+  },
+  {
+   "id": "56yc0yI7uNQ",
+   "title": "This Robot Swaps a Car Battery in 3 Minutes",
+   "channel": "Engineering with Rosie",
+   "handle": "EngineeringwithRosie",
+   "kind": "explainer"
+  },
+  {
+   "id": "A0mPiV2Bzuo",
+   "title": "Why Houses Have Solar Panels, Not Wind Turbines",
+   "channel": "Engineering with Rosie",
+   "handle": "EngineeringwithRosie",
    "kind": "explainer"
   },
   {
@@ -102,13 +116,6 @@
   {
    "id": "kgV1IXcMZLk",
    "title": "Australia Just Installed Its 100th Community Battery!",
-   "channel": "Engineering with Rosie",
-   "handle": "EngineeringwithRosie",
-   "kind": "explainer"
-  },
-  {
-   "id": "KFt4EmAfZ7A",
-   "title": "The Insane Job of Wind Turbine Technicians",
    "channel": "Engineering with Rosie",
    "handle": "EngineeringwithRosie",
    "kind": "explainer"
