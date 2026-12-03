@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:25:23.107444+00:00",
+ "updated": "2026-12-03T13:50:43.540151+00:00",
  "videos": [
   {
    "id": "KrmXrao8zdE",
@@ -230,6 +230,13 @@
    "title": "Name That Infrastructure (Ep. 6) #shorts",
    "channel": "Practical Engineering",
    "handle": "PracticalEngineeringChannel",
+   "kind": "explainer"
+  },
+  {
+   "id": "-kvc3J4ZuYY",
+   "title": "We joined Truth Social to talk about climate change...",
+   "channel": "Simon Clark",
+   "handle": "SimonClark",
    "kind": "explainer"
   },
   {
