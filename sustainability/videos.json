@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-14T02:39:19.939211+00:00",
+ "updated": "2026-12-15T08:56:14.655700+00:00",
  "videos": [
+  {
+   "id": "ynwO06nWgkg",
+   "title": "Buy a Climate Town T-Shirt!",
+   "channel": "Climate Town",
+   "handle": "ClimateTown",
+   "kind": "explainer"
+  },
   {
    "id": "KrmXrao8zdE",
    "title": "Why is my power bill so high?!?",
@@ -30,10 +37,10 @@
    "kind": "explainer"
   },
   {
-   "id": "2El50dt7rVk",
-   "title": "Gas Ads Have Changed, Man",
-   "channel": "Climate Town",
-   "handle": "ClimateTown",
+   "id": "yxtqAtytYLQ",
+   "title": "Australia Built the World's First Big Battery on a Twitter Bet",
+   "channel": "Engineering with Rosie",
+   "handle": "EngineeringwithRosie",
    "kind": "explainer"
   },
   {
@@ -100,10 +107,10 @@
    "kind": "explainer"
   },
   {
-   "id": "gSb83x4Y6-Y",
-   "title": "The World's Largest Electric Plane Just Took Flight!",
-   "channel": "Engineering with Rosie",
-   "handle": "EngineeringwithRosie",
+   "id": "pyZFs1e-HlI",
+   "title": "How Jeddah Tower's BUTTRESSED Core Is Built",
+   "channel": "The B1M",
+   "handle": "TheB1M",
    "kind": "explainer"
   },
   {
@@ -123,20 +130,6 @@
   {
    "id": "D4QNDBfNwGM",
    "title": "The UAE's New Passenger Railway",
-   "channel": "The B1M",
-   "handle": "TheB1M",
-   "kind": "explainer"
-  },
-  {
-   "id": "SvUoYK_f2Ek",
-   "title": "Why LONDON's Construction Projects Are So COMPLEX",
-   "channel": "The B1M",
-   "handle": "TheB1M",
-   "kind": "explainer"
-  },
-  {
-   "id": "2JOWMS3X-nM",
-   "title": "Russia is Building a Nuclear Power Plant Inside NATO",
    "channel": "The B1M",
    "handle": "TheB1M",
    "kind": "explainer"
@@ -219,6 +212,13 @@
    "kind": "explainer"
   },
   {
+   "id": "jf8vLVom2wU",
+   "title": "These tech companies chose AI over Net Zero...",
+   "channel": "Simon Clark",
+   "handle": "SimonClark",
+   "kind": "explainer"
+  },
+  {
    "id": "EXejy3uDdZw",
    "title": "How bad were Europe's 2026 heatwaves, really?",
    "channel": "Simon Clark",
@@ -228,13 +228,6 @@
   {
    "id": "-kvc3J4ZuYY",
    "title": "We joined Truth Social to talk about climate change...",
-   "channel": "Simon Clark",
-   "handle": "SimonClark",
-   "kind": "explainer"
-  },
-  {
-   "id": "Rlu5fyx1aMc",
-   "title": "Big Oil is up to no good... and using AI",
    "channel": "Simon Clark",
    "handle": "SimonClark",
    "kind": "explainer"
