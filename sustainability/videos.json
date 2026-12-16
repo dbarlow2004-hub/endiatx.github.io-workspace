@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:13:08.018747+00:00",
+ "updated": "2026-12-16T20:25:29.616439+00:00",
  "videos": [
   {
    "id": "ynwO06nWgkg",
@@ -104,6 +104,13 @@
    "title": "What If Your Windows Could Generate Electricity?",
    "channel": "Engineering with Rosie",
    "handle": "EngineeringwithRosie",
+   "kind": "explainer"
+  },
+  {
+   "id": "4FmzQrCmEkE",
+   "title": "Germany's STALLED Skyscraper",
+   "channel": "The B1M",
+   "handle": "TheB1M",
    "kind": "explainer"
   },
   {
