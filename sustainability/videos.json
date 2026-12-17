@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:25:29.616439+00:00",
+ "updated": "2026-12-17T17:20:06.917178+00:00",
  "videos": [
   {
    "id": "ynwO06nWgkg",
@@ -34,6 +34,13 @@
    "title": "A Gas Leak So Big They Don't Have A Term For It",
    "channel": "Climate Town",
    "handle": "ClimateTown",
+   "kind": "explainer"
+  },
+  {
+   "id": "gp2Rc03L2ms",
+   "title": "Why This Wind Turbine Has Only Two Blades",
+   "channel": "Engineering with Rosie",
+   "handle": "EngineeringwithRosie",
    "kind": "explainer"
   },
   {
@@ -95,13 +102,6 @@
   {
    "id": "6QLI4EkJNFE",
    "title": "Could Robots Make Solar Power Cheaper?",
-   "channel": "Engineering with Rosie",
-   "handle": "EngineeringwithRosie",
-   "kind": "explainer"
-  },
-  {
-   "id": "YlJjUuXqK70",
-   "title": "What If Your Windows Could Generate Electricity?",
    "channel": "Engineering with Rosie",
    "handle": "EngineeringwithRosie",
    "kind": "explainer"
@@ -216,27 +216,6 @@
    "title": "Name That Infrastructure (Ep. 6) #shorts",
    "channel": "Practical Engineering",
    "handle": "PracticalEngineeringChannel",
-   "kind": "explainer"
-  },
-  {
-   "id": "jf8vLVom2wU",
-   "title": "These tech companies chose AI over Net Zero...",
-   "channel": "Simon Clark",
-   "handle": "SimonClark",
-   "kind": "explainer"
-  },
-  {
-   "id": "EXejy3uDdZw",
-   "title": "How bad were Europe's 2026 heatwaves, really?",
-   "channel": "Simon Clark",
-   "handle": "SimonClark",
-   "kind": "explainer"
-  },
-  {
-   "id": "-kvc3J4ZuYY",
-   "title": "We joined Truth Social to talk about climate change...",
-   "channel": "Simon Clark",
-   "handle": "SimonClark",
    "kind": "explainer"
   },
   {
