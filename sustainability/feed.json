@@ -1,6 +1,1318 @@
 {
- "updated": "2026-12-17T17:20:06.918488+00:00",
+ "updated": "2026-12-18T16:57:22.506486+00:00",
  "articles": [
+  {
+   "title": "New tariffs won’t hit First Solar, but it’s raising panel prices anyway",
+   "link": "https://www.canarymedia.com/articles/solar/new-tariffs-first-solar-prices",
+   "source": "Canary Media",
+   "summary": "Earlier this month, a new era of solar trade protectionism took hold in the U.S., as the federal government set price floors for imported silicon-based panels and their precursor materials. Ostensibly, these tariffs represent a trade-off on behalf of the public good: American con",
+   "published": "2026-12-18T08:30:00+00:00",
+   "topics": [
+    "Solar",
+    "Energy Prices",
+    "Policy"
+   ],
+   "score": 6,
+   "view": "climate",
+   "id": "cb8a9f0",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Alabama Regulators Wrote New Data Center Rules. Average Alabamians Had Little Say.",
+   "link": "https://insideclimatenews.org/news/18122026/alabama-residents-left-out-of-new-data-center-rules/",
+   "source": "Inside Climate News",
+   "summary": "Wired for Profit: Seventh in a series about Alabama Power’s influence over electric rates, renewable energy, pollution and politics in the Yellowhammer State. Lucille Kimble-Foster was determined. A longtime nurse and community organizer, Kimble-Foster had heard that the Alabama ",
+   "published": "2026-12-18T10:00:00+00:00",
+   "topics": [
+    "Storage & Grid",
+    "Energy Prices",
+    "Clean Tech"
+   ],
+   "score": 4,
+   "view": "climate",
+   "id": "c94da47",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Gas plants planned for US data centers could rival Canada’s emissions",
+   "link": "https://grist.org/business/gas-plants-planned-for-us-data-centers-could-rival-canadas-emissions/",
+   "source": "Grist",
+   "summary": "Researchers found plans for 130 new gas-fired power stations for data centers, 76 percent more than they found in April.",
+   "published": "2026-12-18T09:45:00+00:00",
+   "topics": [
+    "Storage & Grid",
+    "Carbon & Net Zero"
+   ],
+   "score": 4,
+   "view": "climate",
+   "id": "658f89a",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Senate Democrats Unveil Bill to Tax AI Data Centers",
+   "link": "https://www.realclearenergy.org/data-center-impacts/links/senate-democrats-unveil-bill-to-tax-ai-data-centers-2026-12-18",
+   "source": "RealClearEnergy",
+   "summary": "Mira Bhakta, The Hill A pair of Senate Democrats unveiled a new bill to tax the energy use of AI data centers “to invest in workers and families,” according to a press release, amid growing...",
+   "published": "2026-12-18T04:58:09+00:00",
+   "topics": [
+    "Storage & Grid",
+    "Energy Prices"
+   ],
+   "score": 4,
+   "view": "mixed",
+   "id": "9227d51",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Black Bayou Reaches FID, Starts Full Construction of Louisiana Natural Gas Storage Hub",
+   "link": "https://naturalgasintel.com/news/black-bayou-reaches-fid-starts-full-construction-of-louisiana-natural-gas-storage-hub/",
+   "source": "NGI",
+   "summary": "Black Bayou Energy Hub said it has reached a final investment decision (FID) and closed $1.4 billion of debt and equity financing for its 44.4 Bcf salt cavern natural gas storage project in Louisiana’s Cameron and Calcasieu Parishes.",
+   "published": "2026-12-17T20:34:00+00:00",
+   "topics": [
+    "Storage & Grid",
+    "Energy Prices"
+   ],
+   "score": 4,
+   "view": "industry",
+   "id": "a3cab5b",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Valar Atomics Secures DOE Clearance for Unrestricted Reactor Operations, Demonstrates Nuclear-Powered AI",
+   "link": "https://www.powermag.com/valar-atomics-secures-doe-clearance-for-unrestricted-reactor-operations-demonstrates-nuclear-powered-ai/",
+   "source": "POWER",
+   "summary": "Six months after its Ward 250 high-temperature gas-cooled reactor (HTGR) achieved criticality in Utah, Valar Atomics has secured Department of Energy (DOE) authorization to conduct unrestricted operations within the reactor’s approved safety basis, following the completion of a p",
+   "published": "2026-12-17T20:26:52+00:00",
+   "topics": [
+    "Policy",
+    "Clean Tech"
+   ],
+   "score": 4,
+   "view": "industry",
+   "id": "b194d96",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Why Natural Gas Prices Plunged 7% Despite a Storage Surprise",
+   "link": "https://naturalgasintel.com/news/why-natural-gas-prices-plunged-7-despite-a-storage-surprise/",
+   "source": "NGI",
+   "summary": "Natural gas futures plunged Thursday despite a larger-than-expected storage pull, with the slowest start to the withdrawal season in at least 16 years eroding near-term winter risk premiums. Contracts for next winter advanced, underscoring the market’s focus on immediate supply a",
+   "published": "2026-12-17T20:18:00+00:00",
+   "topics": [
+    "Storage & Grid",
+    "Energy Prices"
+   ],
+   "score": 4,
+   "view": "industry",
+   "id": "9564067",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "EV charging is a market-driven tool that can strengthen the grid as power demand rises: EVgo CEO",
+   "link": "https://www.utilitydive.com/news/ev-charging-is-a-flexible-market-driven-tool-that-can-strengthen-the-grid/875890/",
+   "source": "Utility Dive",
+   "summary": "Electric vehicle charging offers utilities a unique value proposition for managing demand and costs while reinforcing grid performance, writes EVgo CEO Badar Khan.",
+   "published": "2026-12-16T16:21:23+00:00",
+   "topics": [
+    "Storage & Grid",
+    "Clean Tech"
+   ],
+   "score": 4,
+   "view": "markets",
+   "id": "6501849",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Don’t wait for a mandate: What sustainability teams can learn from Alaska’s microgrids",
+   "link": "https://trellis.net/article/dont-wait-for-a-mandate-what-sustainability-teams-can-learn-from-alaskas-microgrids/",
+   "source": "Trellis",
+   "summary": "Alaska's remote communities didn't need a policy mandate to embrace renewables: cost and reliability were reason enough. The post Don’t wait for a mandate: What sustainability teams can learn from Alaska’s microgrids appeared first on Trellis .",
+   "published": "2026-12-16T15:33:50+00:00",
+   "topics": [
+    "Sustainable Development",
+    "Policy",
+    "Clean Tech"
+   ],
+   "score": 4,
+   "view": "climate",
+   "id": "b358e68",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Push for $3,500 EV incentives in up to 10 more states is the wrong fix",
+   "link": "https://electrek.co/2026/12/18/state-ev-incentives-3500-mike-murphy-wrong-approach/",
+   "source": "Electrek",
+   "summary": "The lobbying group that helped California launch its $3,500 EV rebate now wants the same incentive in eight to 10 more states next year, starting with Michigan and Texas. It’s an attempt to replace the $7,500 federal tax credit, which sent US EV sales down 46% in a single quarter",
+   "published": "2026-12-18T16:19:51+00:00",
+   "topics": [
+    "Policy",
+    "Clean Tech"
+   ],
+   "score": 3,
+   "view": "climate",
+   "id": "41a8a0a",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Strategic procurement for renewable energy: Four lessons on how supply chain strategy drives project economics",
+   "link": "https://www.renewableenergyworld.com/energy-business/new-project-development/strategic-procurement-for-renewable-energy-four-lessons-on-how-supply-chain-strategy-drives-project-economics/",
+   "source": "Renewable Energy World",
+   "summary": "The choices we make about when to buy, what to standardize, which suppliers to commit to, and how to structure agreements determine schedule certainty, margin, and risk exposure just as surely as module efficiency or inverter topology, writes contributor Varun Harnathka of storag",
+   "published": "2026-12-18T11:00:00+00:00",
+   "topics": [
+    "Efficiency",
+    "Clean Tech"
+   ],
+   "score": 3,
+   "view": "markets",
+   "id": "90dc805",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Colorado is offering up to $7,500 off a new EV – but there’s a catch",
+   "link": "https://electrek.co/2026/12/17/colorado-is-offering-up-to-7500-off-a-new-ev-but-theres-a-catch/",
+   "source": "Electrek",
+   "summary": "Colorado is bumping up its EV tax credit on January 1, and if you’re lucky enough to get picked for the state’s new $3,000 EV rebate, you could save up to $7,500 on a new EV. more…",
+   "published": "2026-12-17T23:36:18+00:00",
+   "topics": [
+    "Policy",
+    "Clean Tech"
+   ],
+   "score": 3,
+   "view": "climate",
+   "id": "a77ef3b",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Nation’s first carbon-capture gas plant sparks backlash in Illinois",
+   "link": "https://www.canarymedia.com/articles/carbon-capture/nations-first-carbon-capture-plant-backlash",
+   "source": "Canary Media",
+   "summary": "Construction started last week on the nation’s first natural gas power plant that aims to capture and sequester its carbon dioxide emissions. It’s in the central Illinois city of Decatur, on the site of a massive Archer Daniels Midland (ADM) ethanol and corn products plant where ",
+   "published": "2026-12-17T22:00:00+00:00",
+   "topics": [
+    "Energy Prices",
+    "Carbon & Net Zero"
+   ],
+   "score": 3,
+   "view": "climate",
+   "id": "24f8b2f",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Post-ITC rooftop solar: Nevada’s 75% locked credit offers lessons for other states",
+   "link": "https://www.utilitydive.com/news/post-itc-rooftop-solar-nevadas-75-locked-credit-still-workssort-of/876302/",
+   "source": "Utility Dive",
+   "summary": "A long-duration export credit lock paired with rate design that rewards on-site power consumption can keep residential solar viable without large federal tax credits, writes Zachary Smith, the founder of Nevada Solar Guide.",
+   "published": "2026-12-17T18:00:00+00:00",
+   "topics": [
+    "Solar",
+    "Policy"
+   ],
+   "score": 3,
+   "view": "markets",
+   "id": "ce085d7",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "FREE JANUARY MASTERCLASS: How to scale renewable electricity across the value chain",
+   "link": "https://www.edie.net/this-january-how-to-scale-renewable-electricity-across-the-value-chain/",
+   "source": "edie",
+   "summary": "edie’s upcoming webinar, in partnership with ACT, provides practical guidance on turning supplier engagement into coordinated action, helping businesses reduce emissions, strengthen supplier capability and move towards implementing renewable electricity across the value chain.",
+   "published": "2026-12-17T16:40:05+00:00",
+   "topics": [
+    "Carbon & Net Zero",
+    "Clean Tech"
+   ],
+   "score": 3,
+   "view": "climate",
+   "id": "08a7caa",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "The long, slow boil of California’s rooftop solar market",
+   "link": "https://www.canarymedia.com/articles/solar/long-slow-boil-california-solar",
+   "source": "Canary Media",
+   "summary": "This is California Wire , a weekly newsletter from Jeff St. John on the state’s clean energy transition. Subscribe to get it weekly via Substack. Welcome back to California Wire! I’m sure you’re familiar with the metaphor of the boiling frog: Put a frog in a pot of boiling water,",
+   "published": "2026-12-17T16:00:00+00:00",
+   "topics": [
+    "Solar",
+    "Clean Tech"
+   ],
+   "score": 3,
+   "view": "climate",
+   "id": "c71ffb6",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "BAAJA meets AI demand without breaking the grid — now let’s make it create affordability",
+   "link": "https://www.renewableenergyworld.com/energy-business/policy-and-regulation/baaja-meets-ai-demand-without-breaking-the-grid-now-lets-make-it-create-affordability/",
+   "source": "Renewable Energy World",
+   "summary": "When non-firm capacity becomes Qualified Power, data centers come online faster, utilities earn new revenue without major new spending, and everyone's rates face downward pressure, writes contributor Christina Hayes.",
+   "published": "2026-12-16T14:56:44+00:00",
+   "topics": [
+    "Storage & Grid",
+    "Energy Prices"
+   ],
+   "score": 3,
+   "view": "markets",
+   "id": "ee4e56c",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Can small modular reactors overcome setbacks and revive nuclear power?",
+   "link": "https://www.canarymedia.com/articles/nuclear/small-modular-reactors-nuclear-ge-vernova-hitachi-darlington-ontario",
+   "source": "Canary Media",
+   "summary": "America’s nuclear power industry has a problem: Its output has barely budged in decades. Small modular reactors could boost uptake of the carbon-free energy source, which proponents say is crucial for deep decarbonization . They argue that SMRs are cheaper, faster, and safer to b",
+   "published": "2026-12-16T08:30:00+00:00",
+   "topics": [
+    "Carbon & Net Zero",
+    "Clean Tech"
+   ],
+   "score": 3,
+   "view": "climate",
+   "id": "0271b6f",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "TotalEnergies Supercharges Rio Grande LNG Expansion With Equity, Offtake Deals",
+   "link": "https://naturalgasintel.com/news/totalenergies-supercharges-rio-grande-lng-expansion-with-equity-offtake-deals/",
+   "source": "NGI",
+   "summary": "TotalEnergies, the top US LNG exporter, is taking additional stakes in the Rio Grande LNG project that developer NextDecade said would significantly advance expansion plans at the site in South Texas.",
+   "published": "2026-12-18T16:55:42+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "9b704e1",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "The 10 biggest US clean energy stories of 2026",
+   "link": "https://www.canarymedia.com/articles/clean-energy/biggest-us-clean-energy-stories-2026",
+   "source": "Canary Media",
+   "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. Phew. We’ve nearly made it through a year that started with a war and ended with the passage of America’s most consequential energy permitting reform in a generation. Both",
+   "published": "2026-12-18T16:42:00+00:00",
+   "topics": [
+    "Clean Tech"
+   ],
+   "score": 2,
+   "view": "climate",
+   "id": "a2829bf",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Southwest, SoCal Natural Gas Spot Prices Outperform",
+   "link": "https://naturalgasintel.com/news/southwest-socal-natural-gas-spot-prices-outperform/",
+   "source": "NGI",
+   "summary": "Daily cash prices for natural gas traded in the Southwestern states of Nevada and Arizona — as well as Southern California — were relatively steady and notably stronger than the national average through the first half of December, supported by pockets of rising demand and supply ",
+   "published": "2026-12-18T16:09:00+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "56159e6",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Iran’s Escalation Threatens to Send Oil Prices Even Higher",
+   "link": "https://oilprice.com/Energy/Crude-Oil/Irans-Escalation-Threatens-to-Send-Oil-Prices-Even-Higher.html",
+   "source": "Oilprice.com",
+   "summary": "Brent rebounds to $90 as escalating Middle East supply risks threaten to outweigh weak Asian oil demand. ICE Brent is back at $90 per barrel, same level as it was last week, however recouping a $7-per-barrel mid-week drop. Iranian attacks on navigation in the Hormuz Strait have b",
+   "published": "2026-12-18T16:00:00+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "0ebb6d7",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Angola’s Oil Production Dips Below Government Target",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Angolas-Oil-Production-Dips-Below-Government-Target.html",
+   "source": "Oilprice.com",
+   "summary": "Angola’s crude oil production slipped in November to below 1 million barrels per day (bpd) and below the government’s expectations as one of Africa’s top oil producers still struggles to revive output two years after it left OPEC. Angola’s crude oil production averaged 978,645 bp",
+   "published": "2026-12-18T15:30:00+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "8e45ba6",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Lexus is finding its footing with EVs, but the 3-row TZ could be its ‘biggest’ hit yet",
+   "link": "https://electrek.co/2026/12/18/lexus-finding-footing-evs-3-row-tz-could-be-biggest-hit-yet/",
+   "source": "Electrek",
+   "summary": "Lexus isn’t exactly known for its EVs, but Toyota’s luxury brand is starting to make some headway. Now, its first three-row electric SUV, the TZ, is rolling out. more…",
+   "published": "2026-12-18T15:29:23+00:00",
+   "topics": [
+    "Clean Tech"
+   ],
+   "score": 2,
+   "view": "climate",
+   "id": "6398ad6",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Mexico’s Bravo LNG Gains Urgency With Global Buyers Seeking US Natural Gas",
+   "link": "https://naturalgasintel.com/news/mexicos-bravo-lng-gains-urgency-with-global-buyers-seeking-us-natural-gas/",
+   "source": "NGI",
+   "summary": "Growing demand from global buyers seeking to diversify natural gas supply amid geopolitical uncertainty could speed development of a second LNG Alliance-backed export project in Mexico, this time on the Gulf Coast.",
+   "published": "2026-12-18T15:25:58+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "aca8372",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "USA Crude Oil Stocks Drop Over 2MM Barrels Week on Week",
+   "link": "https://www.rigzone.com/news/usa_crude_oil_stocks_drop_over_2mm_barrels_week_on_week-18-dec-2026-185355-article/?rss=true",
+   "source": "Rigzone",
+   "summary": "Commercial crude oil stocks, not including the SPR, came in at 422.481 million barrels on December 11, the EIA's latest weekly petroleum status report revealed.",
+   "published": "2026-12-18T15:17:48+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "e8120e9",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
+   "link": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
+   "source": "Utility Dive",
+   "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
+   "published": "2026-12-18T15:13:01+00:00",
+   "topics": [
+    "Carbon & Net Zero"
+   ],
+   "score": 2,
+   "view": "markets",
+   "id": "f10f550",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Why Cheaper Oil Won’t Bring Down Your Electricity Bill",
+   "link": "https://oilprice.com/Energy/Energy-General/Why-Cheaper-Oil-Wont-Bring-Down-Your-Electricity-Bill.html",
+   "source": "Oilprice.com",
+   "summary": "Americans are finally getting some relief at the gasoline pump. After a year of unusually high fuel prices, gasoline prices have fallen substantially from their summer peaks, providing some welcome relief to household budgets. According to AAA’s latest report, the national averag",
+   "published": "2026-12-18T15:00:00+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "6e35b80",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Oil Pipeline Cos Push to Overhaul Contracting Rules",
+   "link": "https://www.rigzone.com/news/wire/oil_pipeline_cos_push_to_overhaul_contracting_rules-18-dec-2026-185351-article/?rss=true",
+   "source": "Rigzone",
+   "summary": "Six of the largest U.S. oil and fuel pipeline operators wrote to lawmakers saying they want federal regulators to change rules preventing the use of long-term shipping contracts on existing infrastructure.",
+   "published": "2026-12-18T14:45:55+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "43f0f20",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates",
+   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68644",
+   "source": "EIA Today in Energy",
+   "summary": "U.S. nuclear power plant operators plan to add about 1,049 megawatts of nuclear capacity additions through planned uprates by 2034, according to reports filed to us in our latest Preliminary Monthly Electric Generator Inventory (EIA-860M). The electrical output of the nuclear pow",
+   "published": "2026-12-18T14:00:00+00:00",
+   "topics": [
+    "Clean Tech"
+   ],
+   "score": 2,
+   "view": "research",
+   "id": "b8c0c9a",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Lake Charles LNG Revived as Souki’s Phoenix Partners With Energy Transfer",
+   "link": "https://naturalgasintel.com/news/lake-charles-lng-revived-as-soukis-phoenix-partners-with-energy-transfer/",
+   "source": "NGI",
+   "summary": "LNG industry pioneer Charif Souki is teaming with Energy Transfer (ET) to revive the Lake Charles LNG export project, betting that Permian Basin producers could underpin a new generation of US export projects.",
+   "published": "2026-12-18T13:50:00+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "5abbfd9",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Exports Prop Up South Central Natural Gas Forwards as Mild Weather Lingers",
+   "link": "https://naturalgasintel.com/news/exports-prop-up-south-central-natural-gas-forwards-as-mild-weather-lingers/",
+   "source": "NGI",
+   "summary": "Growing export and industrial demand lent support to South Central forward natural gas prices this week, even as persistently mild weather suppressed heating consumption in the nation’s largest winter gas markets.",
+   "published": "2026-12-18T13:50:00+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "e3e743d",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Dismal Demand Signals Send Natural Gas Futures Downward",
+   "link": "https://naturalgasintel.com/news/dismal-demand-signals-send-natural-gas-futures-downward/",
+   "source": "NGI",
+   "summary": "Having plummeted yesterday on bearish updates to an already meager heating demand outlook, natural gas futures found no relief in early Friday trading.",
+   "published": "2026-12-18T13:41:51+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "aba8097",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
+   "source": "Oilprice.com",
+   "summary": "Chinese and Indian refiners demand flexibility and exemption clauses in the 2027 term contracts with the Middle Eastern producers following this year’s disruption to supplies amid the Iran war, industry sources have told Reuters. Just two weeks before the new year, refiners in th",
+   "published": "2026-12-18T13:30:00+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "be969e1",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Janus battery-swap system for electric semi trucks gets government funding",
+   "link": "https://electrek.co/2026/12/18/janus-battery-swap-system-for-electric-semi-trucks-gets-government-funding/",
+   "source": "Electrek",
+   "summary": "Heavy-duty powertrain specialists Janus have made a name for themselves with clever engineering and great-looking trucks – this week, they made history by becoming the first battery-swap network for heavy trucks to receive federal funding in Australia. more…",
+   "published": "2026-12-18T12:46:51+00:00",
+   "topics": [
+    "Storage & Grid"
+   ],
+   "score": 2,
+   "view": "climate",
+   "id": "4d2d3d1",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Tanker Attacks Put Iraq’s Oil Lifeline in the Crosshairs",
+   "link": "https://oilprice.com/Energy/Energy-General/Tanker-Attacks-Put-Iraqs-Oil-Lifeline-in-the-Crosshairs.html",
+   "source": "Oilprice.com",
+   "summary": "Politics, Geopolitics & Conflict Iran's attacks on tankers off Basra have put Baghdad in a particularly uncomfortable position. Iraq has spent much of this year trying to stay out of a direct confrontation with Tehran, even as Iranian-backed militias operate on its territory and ",
+   "published": "2026-12-18T12:30:00+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "35cf1b7",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Oil Prices Surge Above $80 as Iran Strikes Eight Tankers",
+   "link": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Surge-Above-80-as-Iran-Strikes-Eight-Tankers.html",
+   "source": "Oilprice.com",
+   "summary": "Oil traders began the week considering whether more crude could reach China from the Western Hemisphere. By Thursday, a wave of tanker attacks had shifted attention back to the risks of moving oil out of the Middle East. The attacks helped lift prices as traders reassessed the co",
+   "published": "2026-12-18T12:30:00+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "b94d375",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "TotalEnergies Bets on U.S. LNG Exports with Rio Grande Expansion",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/TotalEnergies-Bets-on-US-LNG-Exports-with-Rio-Grande-Expansion.html",
+   "source": "Oilprice.com",
+   "summary": "TotalEnergies is betting on expanding its leading position in U.S. LNG exports after signing a strategic agreement with NextDecade to expand the production and export capacity of the Rio Grande LNG project in Texas. TotalEnergies and NextDecade on Friday signed a Strategic Framew",
+   "published": "2026-12-18T12:30:00+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "9522704",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Analysts Look at Oil, Gas Price Divergence",
+   "link": "https://www.rigzone.com/news/analysts_look_at_oil_gas_price_divergence-18-dec-2026-185349-article/?rss=true",
+   "source": "Rigzone",
+   "summary": "'Crude is trading missiles while natural gas is trading the thermometer', Phil Flynn, Senior Market Analyst at the PRICE Futures Group and contributor to FOX Business Network, told Rigzone.",
+   "published": "2026-12-18T12:24:37+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "0692fd6",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "China-Bound Tankers Carrying 1.3 Million Barrels of Venezuelan Oil Make U-Turn",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/China-Bound-Tankers-Carrying-13-Million-Barrels-of-Venezuelan-Oil-Make-U-Turn.html",
+   "source": "Oilprice.com",
+   "summary": "Two tankers carrying Venezuelan crude that earlier this month were signaling arrivals in China are now bound for Malaysia and Singapore, tanker-tracking data monitored by Bloomberg show, in a sign that Chinese refiners may have to wait longer to eventually receive their first Ven",
+   "published": "2026-12-18T11:30:00+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "f18ac88",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Masirah Starts Up New Yumna Well as Omani Field's Output Declines",
+   "link": "https://www.rigzone.com/news/masirah_starts_up_new_yumna_well_as_omani_fields_output_declines-18-dec-2026-185347-article/?rss=true",
+   "source": "Rigzone",
+   "summary": "Masirah Oil started producing from a new infill well at Yumna offshore Oman, part of a multi-well campaign to offset natural decline at the Block 50 field.",
+   "published": "2026-12-18T10:28:07+00:00",
+   "topics": [
+    "Energy Prices",
+    "Carbon & Net Zero"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "0d885df",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Data centers are fueling a boom in off-grid gas plants. Here’s where.",
+   "link": "https://www.canarymedia.com/articles/data-centers/off-grid-gas-plants-map-us",
+   "source": "Canary Media",
+   "summary": "See more from Canary Media’s ​“Chart of the Week” column . Patience is a virtue — one that data center developers in the U.S. don’t seem to have. In their hurry to satiate the AI boom’s computing needs, many companies are looking to skip the line for grid connection and instead r",
+   "published": "2026-12-18T08:30:00+00:00",
+   "topics": [
+    "Storage & Grid"
+   ],
+   "score": 2,
+   "view": "climate",
+   "id": "86ece82",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Goldman Sachs Warns of Prolonged Pain for Oil Shippers",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Warns-of-Prolonged-Pain-for-Oil-Shippers.html",
+   "source": "Oilprice.com",
+   "summary": "Freight costs for maritime transport will remain elevated until the war in the Middle East ends, Goldman Sachs has forecast, citing soaring tanker rates amid ship-to-ship transfers and attacks on vessels in the Persian Gulf. “Freight rates remain high because the Mideast conflict",
+   "published": "2026-12-18T08:30:00+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "9a9cfbd",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Why Oil Prices Could Remain Stubbornly High in 2027",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Why-Oil-Prices-Could-Remain-Stubbornly-High-in-2027.html",
+   "source": "Oilprice.com",
+   "summary": "Crude oil prices could remain elevated in 2027, with Brent crude ranging between $80 and $90 per barrel for most of the year, ICICI Bank has forecast, citing the war in the Middle East and the resulting supply disruption. According to the Indian lender, Brent may only dip below $",
+   "published": "2026-12-18T07:30:00+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "15198ce",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Global Oil Imports at Record High on Gulf Flows",
+   "link": "https://www.rigzone.com/news/wire/global_oil_imports_at_record_high_on_gulf_flows-18-dec-2026-185346-article/?rss=true",
+   "source": "Rigzone",
+   "summary": "Global imports of crude by sea surged to a record last month as flows from the Middle East continued a resurgence and other major exporting regions maintained heightened shipments, according to leading oil-and-shipping analytics firms.",
+   "published": "2026-12-18T07:13:07+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "7fba26d",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html",
+   "source": "Oilprice.com",
+   "summary": "Intensifying attacks on tankers in the Strait of Hormuz this week prompted a reversal of a decline in crude oil prices from earlier this month, as glut predictions took a back seat to security of supply. At the time of writing, Brent crude was trading at $89.31 per barrel, and We",
+   "published": "2026-12-18T05:50:00+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "94404cc",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Why Are Euro Gas Prices Plunging?",
+   "link": "https://www.realclearenergy.org/natural-gas/links/why-are-euro-gas-prices-plunging-2026-12-18",
+   "source": "RealClearEnergy",
+   "summary": "ZeroHedge, Oil Price European natural gas prices tumbled below 70 euros per megawatt-hour for the first time this winter as surging US LNG exports to the energy-stricken continent, milder...",
+   "published": "2026-12-18T04:58:09+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "mixed",
+   "id": "8db37d9",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Unions Warn Dems: Don't Ban Data Centers",
+   "link": "https://www.realclearenergy.org/data-center-impacts/links/unions-warn-dems-dont-ban-data-centers-2026-12-18",
+   "source": "RealClearEnergy",
+   "summary": "Alex Thompson, Axios Some union leaders are warning potential 2028 Democratic candidates to resist progressives' calls to stop data center development — or risk losing union workers' support.",
+   "published": "2026-12-18T04:58:09+00:00",
+   "topics": [
+    "Storage & Grid"
+   ],
+   "score": 2,
+   "view": "mixed",
+   "id": "26043eb",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Unions Warn Dems on Data Centers",
+   "link": "https://www.realclearenergy.org/data-center-impacts/links/unions-warn-dems-on-data-centers-2026-12-18",
+   "source": "RealClearEnergy",
+   "summary": "Lauren Giella, Newsweek Data center construction comes with the promise of economic investment and new jobs during construction and through operation and upkeep of the facilities. While...",
+   "published": "2026-12-18T04:58:09+00:00",
+   "topics": [
+    "Storage & Grid"
+   ],
+   "score": 2,
+   "view": "mixed",
+   "id": "7fb83ff",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Record LNG Prices: South Korea Back to Coal",
+   "link": "https://www.realclearenergy.org/coal/links/record-lng-prices-south-korea-back-to-coal-2026-12-18",
+   "source": "RealClearEnergy",
+   "summary": "Natalia Katona, Oil Price South Korea has emerged as one of the most striking examples of how the surge in LNG prices following the outbreak of the US-Iran war has reshaped Asia’s power markets....",
+   "published": "2026-12-18T04:58:09+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "mixed",
+   "id": "ae91c8f",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "AI Gas Buildout: Very Large, Very Speculative",
+   "link": "https://www.realclearenergy.org/data-center-power/links/ai-gas-buildout-very-large-very-speculative-2026-12-18",
+   "source": "RealClearEnergy",
+   "summary": "Ben Geman, Axios Fresh data reveals the growing scale of plans to power data centers with natural gas — and the uncertainty over how much ultimately gets built. Why it matters: The AI boom is a...",
+   "published": "2026-12-18T04:58:09+00:00",
+   "topics": [
+    "Storage & Grid",
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "mixed",
+   "id": "d23898b",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Georgia Regulators Are Beginning to Push Back on Data Center Boom",
+   "link": "https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium/",
+   "source": "Inside Climate News",
+   "summary": "Georgia has become one of the country’s leading markets for data center development, and the industry’s growth shows little sign of slowing. But growing concerns over electricity costs and the demands of powering the industry’s expansion are prompting a closer look at that growth",
+   "published": "2026-12-17T23:36:04+00:00",
+   "topics": [
+    "Storage & Grid"
+   ],
+   "score": 2,
+   "view": "climate",
+   "id": "d371c59",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Which $30,000 EV offers the most value?",
+   "link": "https://electrek.co/2026/12/17/30000-ev-offers-most-value/",
+   "source": "Electrek",
+   "summary": "You don’t have to spend a fortune to get a good electric car anymore. The Kia EV3 , Chevy Bolt, and Nissan Leaf all make a compelling case starting at around $30,000, but which one gives you the most bang for your buck? more…",
+   "published": "2026-12-17T22:52:00+00:00",
+   "topics": [
+    "Clean Tech"
+   ],
+   "score": 2,
+   "view": "climate",
+   "id": "e011c6d",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Southeast Natural Gas Premiums Unravel Despite Returning Cold",
+   "link": "https://naturalgasintel.com/news/southeast-natural-gas-premiums-unravel-despite-returning-cold/",
+   "source": "NGI",
+   "summary": "Southeast natural gas prices led a nationwide sell-off Thursday, with downstream premiums shrinking sharply and scheduled volumes retreating across three major pipeline systems despite another round of colder weather approaching the region.",
+   "published": "2026-12-17T22:45:52+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "796a215",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Oil Surges as Iran Intensifies Attacks",
+   "link": "https://www.rigzone.com/news/wire/oil_surges_as_iran_intensifies_attacks-17-dec-2026-185345-article/?rss=true",
+   "source": "Rigzone",
+   "summary": "Oil surged 4% as renewed shipping threats, stronger equities and a weaker dollar supported prices.",
+   "published": "2026-12-17T22:13:24+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "2cd71ee",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Wawa now offers EV charging at 1 in 4 stores",
+   "link": "https://electrek.co/2026/12/17/wawa-now-offers-ev-charging-at-1-in-4-stores/",
+   "source": "Electrek",
+   "summary": "If you’re a fan of Wawa’s made-to-order hoagies and drive an EV, you’re in luck. The convenience store chain now offers EV charging at more than 300 stores – that’s around a quarter of all its locations. more…",
+   "published": "2026-12-17T21:38:03+00:00",
+   "topics": [
+    "Clean Tech"
+   ],
+   "score": 2,
+   "view": "climate",
+   "id": "cf4c0d1",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "The Wrap-up Healthcare Bill Is a Mixed Bag",
+   "link": "https://www.aei.org/economics/the-wrap-up-healthcare-bill-is-a-mixed-bag/",
+   "source": "AEI",
+   "summary": "The House passed a large package of healthcare provisions on December 14 that represents much of the unfinished legislative business of the key committees, with action in the Senate possible in the coming days. The post The Wrap-up Healthcare Bill Is a Mixed Bag appeared first on",
+   "published": "2026-12-17T21:32:48+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "freemarket",
+   "id": "3cb1fc6",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Poland’s PGE, Ocean Winds Collaborating to Install Additional 1.3-GW Offshore Wind in Baltic Sea",
+   "link": "https://www.powermag.com/polands-pge-ocean-winds-collaborating-to-install-additional-1-3-gw-offshore-wind-in-baltic-sea/",
+   "source": "POWER",
+   "summary": "Polish state-owned offshore developer PGE Baltica and Ocean Winds are going to jointly develop, construction and operate what could be one of the biggest wind energy sites ever in the Baltic Sea. Baltica 9+ is envisioned as a 1.3-GW offshore wind power complex and follows years f",
+   "published": "2026-12-17T21:28:21+00:00",
+   "topics": [
+    "Wind"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "6d0177e",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Chevy, GMC, and Cadillac EV drivers gain access to another 900 fast chargers",
+   "link": "https://electrek.co/2026/12/17/chevy-gmc-cadillac-ev-drivers-gain-access-to-another-900-fast-chargers/",
+   "source": "Electrek",
+   "summary": "GM is making it easier for Chevrolet, GMC, and Cadillac EV drivers to find and use public DC fast-charging sites through Energy Pass, adding around 900 Red E chargers to the network. more…",
+   "published": "2026-12-17T21:08:11+00:00",
+   "topics": [
+    "Clean Tech"
+   ],
+   "score": 2,
+   "view": "climate",
+   "id": "a3d453d",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Natural Gas Forwards Diverge as South Central Demand Bucks National Winter Slump",
+   "link": "https://naturalgasintel.com/news/natural-gas-forwards-diverge-as-south-central-demand-bucks-national-winter-slump/",
+   "source": "NGI",
+   "summary": "Growing export and industrial demand lent support to South Central forward natural gas prices this week, even as persistently mild weather suppressed heating consumption in the nation’s largest winter gas markets.",
+   "published": "2026-12-17T20:10:00+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "f3bb59b",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Volvo wants to make charging your EV at home cheaper, with cash back",
+   "link": "https://electrek.co/2026/12/17/volvo-charging-ev-at-home-cheaper-with-cash-back/",
+   "source": "Electrek",
+   "summary": "Volvo wants to make charging your EV or PHEV at home more affordable by offering drivers cashback for plugging in. more…",
+   "published": "2026-12-17T20:04:09+00:00",
+   "topics": [
+    "Clean Tech"
+   ],
+   "score": 2,
+   "view": "climate",
+   "id": "262ae5e",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Rehlko’s UK Energy Storage Push Closing in on 1 GWh as Europe Intensifies Battery Buildout",
+   "link": "https://www.powermag.com/rehlkos-uk-energy-storage-push-closing-in-on-1-gwh-as-europe-intensifies-battery-buildout/",
+   "source": "POWER",
+   "summary": "Grid-scale battery storage is moving at hyperspace speed in Europe and United Kingdom as they race to embrace new paths to energy resiliency amidst regional and global geopolitical turmoil. For example, power generation provider Rehlko this week revealed that its Clarke Energy bu",
+   "published": "2026-12-17T18:44:29+00:00",
+   "topics": [
+    "Storage & Grid"
+   ],
+   "score": 2,
+   "view": "industry",
+   "id": "e00d772",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "States file FERC complaint over PJM governance, citing permitting reform law",
+   "link": "https://www.utilitydive.com/news/states-file-ferc-complaint-over-pjm-governance-citing-permitting-reform-law/886137/",
+   "source": "Utility Dive",
+   "summary": "Regulators would likely be receptive to the states’ arguments, but the filing could also be part of a negotiation strategy, said Mary Yang, an energy lawyer who previously worked as external counsel for PJM.",
+   "published": "2026-12-17T18:00:00+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "markets",
+   "id": "eb9b618",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Congress passes bill that will make cars more expensive, kill US auto industry",
+   "link": "https://electrek.co/2026/12/17/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/",
+   "source": "Electrek",
+   "summary": "The US Congress has passed a bill that would ban Chinese autos from even entering the US for the next 15 years, the latest sign of America’s absolute surrender of the global US auto industry to China. The bill will make cars more expensive for Americans, restrict the country from",
+   "published": "2026-12-17T17:57:00+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "climate",
+   "id": "658e83c",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "GM and Hyundai end EV partnership before it bears fruit",
+   "link": "https://electrek.co/2026/12/16/gm-and-hyundai-end-ev-partnership-before-it-bears-fruit/",
+   "source": "Electrek",
+   "summary": "GM and Hyundai have reportedly ended the electric car partnership they forged two years ago, before it was able to bear any fruit for the two companies. more…",
+   "published": "2026-12-16T20:24:58+00:00",
+   "topics": [
+    "Clean Tech"
+   ],
+   "score": 2,
+   "view": "climate",
+   "id": "cf4dc46",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Enverus acquires power sector consulting firm Grid Strategies",
+   "link": "https://www.renewableenergyworld.com/energy-business/enverus-acquires-power-sector-consulting-firm-grid-strategies/",
+   "source": "Renewable Energy World",
+   "summary": "he companies will combine Grid Strategies' regulatory intelligence and industry-trend scope with Enverus' proprietary power, transmission, gas, land, interconnection, and market datasets.",
+   "published": "2026-12-16T16:43:35+00:00",
+   "topics": [
+    "Storage & Grid"
+   ],
+   "score": 2,
+   "view": "markets",
+   "id": "182d93d",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "IKEA, Polestar and Octopus urge Government to maintain EV ambitions",
+   "link": "https://www.edie.net/ikea-polestar-and-octopus-urge-government-to-maintain-ev-ambitions/",
+   "source": "edie",
+   "summary": "Over 100 organisations have written to First Secretary of State Louise Haigh to warn against steep reductions to the Zero Emission Vehicle (ZEV) Mandate, following reports that the 2030 target could drop to 53%.",
+   "published": "2026-12-16T16:31:10+00:00",
+   "topics": [
+    "Clean Tech"
+   ],
+   "score": 2,
+   "view": "climate",
+   "id": "db452a9",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Hyundai unveils the new Santa Fe, which will soon get a 600-mile extended-range EV",
+   "link": "https://electrek.co/2026/12/16/hyundai-unveils-new-santa-fe-soon-get-600-mile-extended-range-ev/",
+   "source": "Electrek",
+   "summary": "The new Hyundai Santa Fe just got a whole lot more interesting. It has a tougher new look, a revamped interior with Hyundai’s latest infotainment system, and an upgraded hybrid system. In 2027, it will become the first Hyundai to offer an extended-range powertrain. more…",
+   "published": "2026-12-16T15:45:42+00:00",
+   "topics": [
+    "Clean Tech"
+   ],
+   "score": 2,
+   "view": "climate",
+   "id": "eaa2516",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "4,500 EVs later, bakery giant Bimbo has learned that the truck is easy part",
+   "link": "https://electrek.co/2026/12/16/4500-evs-later-bakery-giant-bimbo-has-learned-that-the-truck-is-easy-part/",
+   "source": "Electrek",
+   "summary": "Over the last few years, the world’s largest bakery has built one of the world’s largest EV delivery fleets, deploying more than 4,500 electric trucks across three continents – along the way, Bimbo learned that putting electric trucks on the road was the easy part. more…",
+   "published": "2026-12-16T12:55:18+00:00",
+   "topics": [
+    "Clean Tech"
+   ],
+   "score": 2,
+   "view": "climate",
+   "id": "7abfb0c",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Oil Sinking Into the Low $70s",
+   "link": "https://www.realclearenergy.org/oil-markets/links/oil-sinking-into-the-low-70s-2026-12-15",
+   "source": "RealClearEnergy",
+   "summary": "Trading Economics",
+   "published": "2026-12-16T12:06:53+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 2,
+   "view": "mixed",
+   "id": "2a3619c",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "What Iceland’s embrace of geothermal energy can teach the US",
+   "link": "https://www.canarymedia.com/articles/geothermal/iceland-geothermal-energy-lessons",
+   "source": "Canary Media",
+   "summary": "Proof of the heat trapped in the Icelandic earth is everywhere you go in the Nordic country. Wisps of steam rise constantly from fissures in the volcanic rock around the capital city of Reykjavík. Tourists and locals alike soak in pools naturally warmed by underground heat. Basic",
+   "published": "2026-12-16T08:30:00+00:00",
+   "topics": [
+    "Clean Tech"
+   ],
+   "score": 2,
+   "view": "climate",
+   "id": "6c81c87",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "National Grid is seeking non-wires alternative solutions to relieve local distribution constraints",
+   "link": "https://www.renewableenergyworld.com/power-grid/distribution/national-grid-is-seeking-non-wires-alternative-solutions-to-relieve-local-distribution-constraints/",
+   "source": "Renewable Energy World",
+   "summary": "Through a recently issued request for proposals, National Grid is eyeing non-wires alternative solutions to relieve localized distribution constraints.",
+   "published": "2026-12-15T20:17:05+00:00",
+   "topics": [
+    "Storage & Grid"
+   ],
+   "score": 2,
+   "view": "markets",
+   "id": "ccc8c0c",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "This adorable new $16k electric mini pickup truck is actually street legal",
+   "link": "https://electrek.co/2026/12/15/this-adorable-new-16k-electric-mini-pickup-truck-is-actually-street-legal/",
+   "source": "Electrek",
+   "summary": "The team behind the most adorable electric microcar in the world, the Microlino, is back with another can’t-miss tiny EV. This time though, they’re focused squarely on utility. Meet the Microverdi – the smallest electric truck and SUV you’ve ever seen! more…",
+   "published": "2026-12-15T19:49:57+00:00",
+   "topics": [
+    "Storage & Grid",
+    "Clean Tech"
+   ],
+   "score": 2,
+   "view": "climate",
+   "id": "fc12905",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "‘A Limited Waste Act’: Green groups say EU Circular Economy Act starts too late",
+   "link": "https://www.edie.net/a-limited-waste-act-green-groups-say-eu-circular-economy-act-starts-too-late/",
+   "source": "edie",
+   "summary": "After several delays, the European Commission has published its Circular Economy Act (CEA), setting out how it plans to keep valuable materials in circulation across the bloc. But with an overarching focus on secondary materials, leaders across the green economy say the Act misse",
+   "published": "2026-12-15T17:19:28+00:00",
+   "topics": [
+    "Sustainable Development"
+   ],
+   "score": 2,
+   "view": "climate",
+   "id": "da063c8",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Cyber Attack Hits Orlen’s Operations in Three European Countries",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Cyber-Attack-Hits-Orlens-Operations-in-Three-European-Countries.html",
+   "source": "Oilprice.com",
+   "summary": "Polish oil and gas giant Orlen has suffered a massive cyber attack, which crippled part of its operations in Poland, Czechia, and Lithuania for hours. Due to the cyber attack, Orlen was also forced to suspend natural gas trading on the Polish Power Exchange. Still, essential ener",
+   "published": "2026-12-18T14:30:00+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 1,
+   "view": "industry",
+   "id": "7683fc8",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Repsol, Reliance, ONGC Target 210,000 Bpd at Venezuela's Carabobo",
+   "link": "https://www.rigzone.com/news/repsol_reliance_ongc_target_210000_bpd_at_venezuelas_carabobo-18-dec-2026-185350-article/?rss=true",
+   "source": "Rigzone",
+   "summary": "Spain's Repsol and Indian companies ONGC and Reliance Industries agreed to redevelop the Carabobo 1 heavy-oil block in Venezuela's Orinoco Belt, targeting to grow production from about 7,000 bpd currently to 210,000 bpd.",
+   "published": "2026-12-18T14:11:30+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 1,
+   "view": "industry",
+   "id": "48a5814",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "2026 Tech Year in Review",
+   "link": "https://www.aei.org/domestic-policy/2026-tech-year-in-review/",
+   "source": "AEI",
+   "summary": "As 2026 comes to a close, we’re looking back at the biggest developments in tech policy. Here’s the technology and innovation team’s year in review. The post 2026 Tech Year in Review appeared first on American Enterprise Institute - AEI .",
+   "published": "2026-12-18T11:00:00+00:00",
+   "topics": [
+    "Policy"
+   ],
+   "score": 1,
+   "view": "freemarket",
+   "id": "b401e3a",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "BMW’s new iX4 promises 400+ miles of range, and it’s almost here [Images]",
+   "link": "https://electrek.co/2026/12/17/bmws-new-ix4-400-miles-range-almost-here-images/",
+   "source": "Electrek",
+   "summary": "BMW’s new iX4 is getting closer to hitting the road, with new images showing the electric SUV coupe arriving at UK docks ahead of its upcoming launch. The iX4 offers 428 miles of EPA range, more than 500 miles on the WLTP cycle, ultra-fast charging at up to 400 kW, and a sportier",
+   "published": "2026-12-17T22:12:28+00:00",
+   "topics": [
+    "Policy"
+   ],
+   "score": 1,
+   "view": "climate",
+   "id": "b13224b",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "How Lime decarbonized at scale after starting with a single journey",
+   "link": "https://trellis.net/article/how-lime-decarbonized-at-scale-after-starting-with-a-single-journey/",
+   "source": "Trellis",
+   "summary": "A long-term climate target tells you where to go, but work starts with deciding what to do differently at scale, writes Lime’s vice president of sustainability Andrew Savage. The post How Lime decarbonized at scale after starting with a single journey appeared first on Trellis .",
+   "published": "2026-12-17T18:09:10+00:00",
+   "topics": [
+    "Sustainable Development"
+   ],
+   "score": 1,
+   "view": "climate",
+   "id": "45d7331",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Apply now: Entries open for the edie Awards 2027",
+   "link": "https://www.edie.net/apply-now-entries-open-for-the-edie-awards-2027/",
+   "source": "edie",
+   "summary": "The UK’s largest corporate sustainability awards scheme is celebrating its 20th year with a restructured programme, built around three pillars and new categories including AI, water and adaptation. Entries close on 13 January.",
+   "published": "2026-12-17T16:41:41+00:00",
+   "topics": [
+    "Sustainable Development"
+   ],
+   "score": 1,
+   "view": "climate",
+   "id": "0579666",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Sanctioned Tanker Exits Hormuz With Transponders Switched On",
+   "link": "https://www.rigzone.com/news/wire/sanctioned_tanker_exits_hormuz_with_transponders_switched_on-17-dec-2026-185344-article/?rss=true",
+   "source": "Rigzone",
+   "summary": "A U.S.-sanctioned oil tanker sailed through the Strait of Hormuz with its transponders switched on this week.",
+   "published": "2026-12-17T16:28:01+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 1,
+   "view": "industry",
+   "id": "97348cf",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "This could be the most consequential part of BAAJA",
+   "link": "https://www.utilitydive.com/news/new-power-plants-wait-years-to-connect-to-the-grid-one-overlooked-provisio/875834/",
+   "source": "Utility Dive",
+   "summary": "The permitting reform law’s consolidated grid planning requirements could speed interconnection times, writes Gaurav Sen at Aurora Energy Research.",
+   "published": "2026-12-17T16:00:00+00:00",
+   "topics": [
+    "Storage & Grid"
+   ],
+   "score": 1,
+   "view": "markets",
+   "id": "2e956be",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Woodside, Aboriginal Corporation Sign Benefits Agreement",
+   "link": "https://www.rigzone.com/news/woodside_aboriginal_corporation_sign_benefits_agreement-17-dec-2026-185341-article/?rss=true",
+   "source": "Rigzone",
+   "summary": "'The agreement provides for production-linked economic benefit payments associated with activities at the Pluto LNG project site'.",
+   "published": "2026-12-17T15:25:47+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 1,
+   "view": "industry",
+   "id": "fef5b9f",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Another EPC shares details of its dalliance with AI-powered construction robots",
+   "link": "https://www.renewableenergyworld.com/solar/utility-scale/another-epc-shares-details-of-its-dalliance-with-ai-powered-construction-robots/",
+   "source": "Renewable Energy World",
+   "summary": "SOLV Energy is collaborating with Gritt AI to automate solar module installation in the United States, and has achieved 200 MW of deployment.",
+   "published": "2026-12-17T13:43:11+00:00",
+   "topics": [
+    "Solar"
+   ],
+   "score": 1,
+   "view": "markets",
+   "id": "f0f00c8",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Iraq Inks Preliminary Terms for Major Fields with Chevron, ExxonMobil",
+   "link": "https://www.rigzone.com/news/iraq_inks_preliminary_terms_for_major_fields_with_chevron_exxonmobil-17-dec-2026-185335-article/?rss=true",
+   "source": "Rigzone",
+   "summary": "Iraqi state-owned oil companies agreed preliminary terms to develop three southern oilfields with Chevron and ExxonMobil, with no financial details disclosed.",
+   "published": "2026-12-17T11:08:14+00:00",
+   "topics": [
+    "Energy Prices"
+   ],
+   "score": 1,
+   "view": "industry",
+   "id": "9a72c7f",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "What will BAAJA mean for the energy sector in 2027?",
+   "link": "https://www.renewableenergyworld.com/energy-business/policy-and-regulation/what-will-baaja-mean-for-the-energy-sector-in-2027/",
+   "source": "Renewable Energy World",
+   "summary": "The Bipartisan American Affordability and Jobs Act (BAAJA) was signed into law on December 3, 2026. It has been billed as the most comprehensive federal permitting reform in decades, and the legislation will have a major impact on the energy sector in 2027 and beyond.",
+   "published": "2026-12-17T11:00:00+00:00",
+   "topics": [
+    "Policy"
+   ],
+   "score": 1,
+   "view": "markets",
+   "id": "3a1247b",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Oh my, AMI: Rhode Island Energy completes three-year smart meter installation project",
+   "link": "https://www.renewableenergyworld.com/power-grid/grid-modernization/oh-my-ami-rhode-island-energy-completes-three-year-smart-meter-installation-project/",
+   "source": "Renewable Energy World",
+   "summary": "Rhode Island Energy has completed a foundational piece of its grid modernization strategy, installing more than a half a million Landis+Gyr's Revelo smart meters.",
+   "published": "2026-12-16T20:08:20+00:00",
+   "topics": [
+    "Storage & Grid"
+   ],
+   "score": 1,
+   "view": "markets",
+   "id": "758eae9",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Highland Electric Fleets adding edge compute to school bus yards",
+   "link": "https://www.utilitydive.com/news/highland-electric-fleets-adding-edge-compute-to-school-bus-yards/886071/",
+   "source": "Utility Dive",
+   "summary": "“Local processing centers” can roughly quadruple power utilization at 2-5 MW sites without requiring on-site generation or local grid upgrades, the company says.",
+   "published": "2026-12-16T18:20:43+00:00",
+   "topics": [
+    "Storage & Grid"
+   ],
+   "score": 1,
+   "view": "markets",
+   "id": "32c7e45",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Georgia PSC orders large load customers to cover additional fuel costs",
+   "link": "https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040/",
+   "source": "Utility Dive",
+   "summary": "“It's a way to ensure that data centers don't shift any of their costs, including fuel costs, to existing customers,” said Tom Krause, public information officer for the Georgia Public Service Commission.",
+   "published": "2026-12-16T16:14:20+00:00",
+   "topics": [
+    "Storage & Grid"
+   ],
+   "score": 1,
+   "view": "markets",
+   "id": "ca1c8cf",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Inside ComEd’s response to landmark climate projections",
+   "link": "https://www.renewableenergyworld.com/power-grid/inside-comeds-response-to-landmark-climate-projections/",
+   "source": "Renewable Energy World",
+   "summary": "ComEd has issued a landmark climate study with the U.S. Department of Energy’s Argonne National Laboratory outlining how severe weather will impact grid investments.",
+   "published": "2026-12-16T11:00:00+00:00",
+   "topics": [
+    "Storage & Grid"
+   ],
+   "score": 1,
+   "view": "markets",
+   "id": "afab97b",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
+   "link": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals/",
+   "source": "Inside Climate News",
+   "summary": "As Democrats prepare to take control of Congress in the new year, some climate advocates on Capitol Hill are reviving a push for big direct federal investment in clean energy. Sen. Elizabeth Warren (D-Mass.), who will hold the No. 3 spot in the Senate leadership when the 120th Co",
+   "published": "2026-12-16T10:00:00+00:00",
+   "topics": [
+    "Clean Tech"
+   ],
+   "score": 1,
+   "view": "climate",
+   "id": "d0044e8",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
+  {
+   "title": "The math behind Crocs’ recycled materials milestone",
+   "link": "https://trellis.net/article/mass-balance-crocs-recycled-materials-milestone/",
+   "source": "Trellis",
+   "summary": "The footwear company uses mass balance calculations to discuss progress toward its goal to include more “bio-circular” feedstock in its products. The post The math behind Crocs’ recycled materials milestone appeared first on Trellis .",
+   "published": "2026-12-16T07:10:00+00:00",
+   "topics": [
+    "Sustainable Development"
+   ],
+   "score": 1,
+   "view": "climate",
+   "id": "04084ea",
+   "added": "2026-12-18T16:55:33.574279+00:00"
+  },
   {
    "title": "How Tariffs Inflate the Carbon Emissions that Companies Report",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcEN4RTREb1g3QS1Cd2pLOEFJdWhLREw4bThPUjVKNDkyZkR0Si12bU9PWHQwY1dFSW5VTXg1UlNWdktaQ2tDZS1KcUFxNHZOekxrSURVbE91VzhYbEJXSVNWY0NfdHIzcV9hUllaaDQ0S09BUjd3aVhJT0ZVY0N0ZU4zS3FweFlabHhkS3hMbzctdw?oc=5",
@@ -4406,1295 +5718,6 @@
    "score": 2,
    "view": "mixed",
    "id": "5250155",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "EMUDl ETF | iShares MSCI EMU CTB Enhanced ESG UCITS ETF (EUR Unhedged)",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44a1ZZTlplblA2VWNDTVpkT1FaUldvWTVGbGdCMmQwQmlMYlhuUk1iQU1QanNBU1Y5U05fYXdkSzZPU24wb0lTU2FDeHlFWS15QWVFbUFVaklLVllt?oc=5",
-   "source": "GuruFocus",
-   "summary": "EMUDl ETF | iShares MSCI EMU CTB Enhanced ESG UCITS ETF (EUR Unhedged) GuruFocus",
-   "published": "2026-12-17T03:27:17+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "4f09266",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Chery’s Trajectory now Beyond Cars Into AI, Robotics, Flying Taxis, Grid Storage",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWmhXWnJBc1VWUEVoM2JQeldCTUcySDNVYWM3RU9TOS1Pdm5LRjM4T1U3NWVqREc4Zm9JTEZ4ck1Gd1poTUo1OWtqMTgwOEtmQnVVWmk3OWJ1aWxyeDBGU21KMXc5SGNyaDhqQUJ1SGcybTBzNjJ1cFFUUGtjRUM5cWxiSGs5Nk1hdENOWW91bGZmVmI5bjhJWlBEdHhGOEloM0xJRFktbjktczlhZ3E4?oc=5",
-   "source": "CleanTechnica",
-   "summary": "Chery’s Trajectory now Beyond Cars Into AI, Robotics, Flying Taxis, Grid Storage CleanTechnica",
-   "published": "2026-12-17T03:12:06+00:00",
-   "topics": [
-    "Storage & Grid"
-   ],
-   "score": 2,
-   "view": "climate",
-   "id": "06bfce4",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Sierra Club Welcomes Decision to Delay Oil Exploration in Arctic National Wildlife Refuge",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYjBiNHhlVDdLTjYzZm14RFpKU1Jsc2FJcDFGcFNyb2RXUUJpM2UxSmplNzllZlBZTU1qWmd1TFhLQkRqV2cxQVZ3VC0ydnJCZC0teDR0WHVBWGJBM3BnSHcxcEd3NnBHMVNDNzZmYlFlazI2cmV6MEE0Zld3cDRjZkR5SE9rWkMyNlFsWFVhM2FYMFdRUGZSZlhQWnhMa2V4UU1fRU5HZ0xtMVlCaVFBX1d3NUNxaVFsbG5UQ1drbFR2X0Nub2c?oc=5",
-   "source": "CleanTechnica",
-   "summary": "Sierra Club Welcomes Decision to Delay Oil Exploration in Arctic National Wildlife Refuge CleanTechnica",
-   "published": "2026-12-17T03:03:40+00:00",
-   "topics": [
-    "Energy Prices"
-   ],
-   "score": 2,
-   "view": "climate",
-   "id": "53e9010",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Sungrow to supply 167 MWh battery storage to PacificLight in Singapore",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX2IydzREcTREUzRlbmx0WllQYU5VQ1J3VVBjZzdPU0g0YlpYWFM4MXBqOE9nVDVoclJZaHpnYW5TWk1SMXBIN0pGUTVGOUpvVVNnWEpUVlB2aVk2a215dEJXNnZXeUotLWcxOEktT0o5a2YwRlFXWjNObGVudlVjY2Q5SmxqSnNNbjdTVUlRdzJyUzFtRmxlTndhSGE?oc=5",
-   "source": "energynews.pro",
-   "summary": "Sungrow to supply 167 MWh battery storage to PacificLight in Singapore energynews.pro",
-   "published": "2026-12-17T03:02:12+00:00",
-   "topics": [
-    "Storage & Grid"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "6b01c9e",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Senate advances Chinese car ban, sending bill back to House",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ3BZcUNUcndYWDZVZnNEUHVObHlvNlpaUUNsVk82akpKMWlQZDVKV2xRVm5HbHpOMmdCZ3kzeGdMNDQzQXVUTzlDbUJzYmhfUmVPMnR1Zm9WTVB3NWNkLWJqLVhmUlRodU1sWWM5ekFTM29GcndzV29makFiLWpwR2RyNmpyckxyTlZVWDNyT1EyaUIyTWpV?oc=5",
-   "source": "Washington Examiner",
-   "summary": "Senate advances Chinese car ban, sending bill back to House Washington Examiner",
-   "published": "2026-12-17T02:57:57+00:00",
-   "topics": [
-    "Energy Prices"
-   ],
-   "score": 2,
-   "view": "freemarket",
-   "id": "ce67da7",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Trump EPA Eliminates More Public Health Safeguards for Coal Plants",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXB3bF9FTWhlSjI1THBpRmhpWnZocmhYb19Tb2ZlUVprWXdmODAwWG1hcENPT3AwRGNJQk5KTlVON3VpU0FITi04UTBCVC11SzlkZmw3LXRwaTl3MllDZEFKbXFOa3lHYmJBbG95a1NtTVRjMGI5V2tuWjJtRnZMeWl6Z1VidmRWTWlqaVdkaDdwVmNXXzZXOGFraGpGMWZRQkhQTVJzbw?oc=5",
-   "source": "CleanTechnica",
-   "summary": "Trump EPA Eliminates More Public Health Safeguards for Coal Plants CleanTechnica",
-   "published": "2026-12-17T02:55:45+00:00",
-   "topics": [
-    "Policy"
-   ],
-   "score": 2,
-   "view": "climate",
-   "id": "932b614",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Rock Island County Board rejects proposed battery storage facility",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOGw3QUN4VVUyal9UZmF1QTVVSC1Ga0FlaDFNUnFtWjZYRzhsWk5Ud3Z0TmxUNHdtWWwxMXlMN1d1VDlreXFQSmVKYnJnT3lDdy1LcEt6QTcwVnFzdkxtakhLeXpTZE1GSW5VUVJEaXU1YXN6SGZCY090Q3o4amhUcHp2Vm5oVjhsYTRHWEpmVGJ5U29obEdxUlB4TzRKY1VfMHpoM1dtZTNna1p0blFqQmVLcnZndWhXZzRLaWhvSzVTNjRwRFFtV0NmZ2E?oc=5",
-   "source": "WQAD",
-   "summary": "Rock Island County Board rejects proposed battery storage facility WQAD",
-   "published": "2026-12-17T02:54:37+00:00",
-   "topics": [
-    "Storage & Grid"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "ceeb9de",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Georgia PSC Requires Data Centers To Pay For Fair Share of Fuel Costs",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS2RMUUIzbjhrNy1rVUFoelVLS19kUlFEUnhzb0lFWmpiZXlGRVM0ekdESENobWxNQ3lsSTNfcno0eU9QUzZXRzdqd2lfcFc0am9DRWVWRk1adjRGdkROdkZscTc4UDMzc1FSdUpURUVLMFRIZk9XQXpWR2NuMjJuZFFfazhNWU83aXBvakNVRGRfbkJtNlptQm1hWEVRLVc3bnBsdGxsZ0hZOUk?oc=5",
-   "source": "CleanTechnica",
-   "summary": "Georgia PSC Requires Data Centers To Pay For Fair Share of Fuel Costs CleanTechnica",
-   "published": "2026-12-17T02:50:33+00:00",
-   "topics": [
-    "Storage & Grid"
-   ],
-   "score": 2,
-   "view": "climate",
-   "id": "be42c76",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Rethinking AI infrastructure: Why energy efficiency and data sovereignty matter",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ18wNFRlQkV2T2JrMjBiaS1BdmFHN1V0UHF1ZjJSNnBIUTVvLUhhN1pOZjhMOFIta1hBZTFnNTJrTko1STFpUnJNdlBzOU0xWl92Vl9kSmlPTzkxSzRXdllsS3N6b0NnMEJVZUlabkJlZW9EOTliWmJjLV9aTFF5UEdqX1dJNjFUZkF5anNGRnhCM28wYVoxYmFqMlNYeVFVZ3p2MmFUUUFQRXU4c003NkhxSllfVnFhV0VfbjAtZw?oc=5",
-   "source": "Australian Manufacturing",
-   "summary": "Rethinking AI infrastructure: Why energy efficiency and data sovereignty matter Australian Manufacturing",
-   "published": "2026-12-17T02:33:17+00:00",
-   "topics": [
-    "Efficiency"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "0409f35",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "New guide to help Samoan households and businesses build energy efficiency and resilience",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLWczWUxzT2hzUDcxQ2tNSmtld1ZDNm42eDNHYlpJTGNvU2o2UlRNbTE2Z254NkdpTUNmUy1VTG4zenVmc2ZMeklqUnFSbGEzTFZzWTJCcVBVS0l6QmdDV3pWODg3dzlPMUpjNXhhTENha2JKcGl6em9BUkN1dEFLTWw2VDVPbElFdmNYbks2MEJBVFZtbzV3NmVQdWV3UWFtdkpINEFNTHJPUFowNDJaZ3R5ZTVSeWRMTXBJTktTNU9mOG55dVBr?oc=5",
-   "source": "United Nations Development Programme",
-   "summary": "New guide to help Samoan households and businesses build energy efficiency and resilience United Nations Development Programme",
-   "published": "2026-12-17T02:26:34+00:00",
-   "topics": [
-    "Efficiency"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "57e359f",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "HHS child agency cut more than a third of all regulations in 2026",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdjN5dWtlMm0tcENNSWxjVS1FVU5XR2k4RjZpQnc0UXhfT20xWENaeDBpNzBmUGlyaHBVVTJDMk1sWW5PcHMzMEt0YzdrRDBkZjBGejJtOHl3LUpXNHgyZmctd1otcHV6dDYxMlNKb3d6OGF6YkQ2YkJvMEg3YXR6eTloc3BwQUJSQjlmanl2X2FfTWo3YWRXVmhmY0RXZkk?oc=5",
-   "source": "Washington Examiner",
-   "summary": "HHS child agency cut more than a third of all regulations in 2026 Washington Examiner",
-   "published": "2026-12-17T02:04:20+00:00",
-   "topics": [
-    "Policy"
-   ],
-   "score": 2,
-   "view": "freemarket",
-   "id": "e1c15aa",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Green transformation in businesses: The role of corporate governance and green finance in reducing carbon emissions.",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdWNFNFdRcTRhX1BJWFlnYUc5WVYzU1FCdzRsa1lNYnVScEp6MlVhbXlPNjNjVHNRSl8zRktMYnJ6d0pGcm5TbDEybXpiYlpacFdieTU3YV9HN3FwSFRaenZNWTE3TWotc1RhVmtDVTFKRWVEWks2Tmx2SnNZM3Qxby1lRld2ZEktMGxlZ2RONG1rVWtia3FDVTI1cFJtYnB2NEJqSlRPSWFHcHpucExTQlltdHNia3FUM1Q5V2dYNGdibWJnMFdIQWhmQVE4NTBhdmlVV2dZZHdUdw?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "Green transformation in businesses: The role of corporate governance and green finance in reducing carbon emissions. Vietnam.vn",
-   "published": "2026-12-17T01:55:10+00:00",
-   "topics": [
-    "Carbon & Net Zero"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "6814625",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "County Council approves letter opposing planned transmission line - The Frederick News-Post",
-   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPbno0MVRxSnRSWWtaMFdtd1Ewb3lESHZMOE5FWWxZUGJvbVpJZHgtVVJrQWM1eklKNTNMNU4wSTRXbmg2RU85bElFUzZPcVVHRER4VVVCa01zOVBFd1JiSXB4R0JOVGRwRTZEZmppeEhaWl82TERSdGplS1lybWN6d0gtck50UjZEQk9INE42S3VwNWtaT2p1anA2ZGxFRzVlYXcyaVlJekhYT2lNdkNJQ0p6dmpFS2o0Q2JrWkJjOUhpMUFlTEZHaEdQV3dWMFExMmc2MXpUeHpZT0d5TG1ZeVg2a3M2T1dMMTQ2bHV2U2k0bXhDWVRfQVpnWDA2S29TT01NVXh0VUJVejY4Y19OcFNSNVk0RmJLWFRlTDJSWTVQUzhHNjRnVU5sMA?oc=5",
-   "source": "The Frederick News-Post",
-   "summary": "County Council approves letter opposing planned transmission line The Frederick News-Post",
-   "published": "2026-12-17T01:55:00+00:00",
-   "topics": [
-    "Storage & Grid"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "423fd02",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Sony has two products that won the \"Best Energy Efficiency Product of 2026\" award.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOXd1RlA1ZWRnX0pGQVZNbXlMTm8yWFlBQjZHQVJrZEN0eWhCWTEweEJ0dnlDMXpKU3Z4SVU5ZTFlVlRXcXJDenBLbkZOUEU2U2l6N3FzSV9ZbjBtSGRmVUxuVFY3VkRhcTI3VjRRTmV2bUZPWDhtYy1UMFBxeDZqTUo3aVZ1OE40U21tZndlZ0k1QllWYzlJbVdKR1RaQ1ljM2ltb1dMcy1XVmZJ?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "Sony has two products that won the \"Best Energy Efficiency Product of 2026\" award. Vietnam.vn",
-   "published": "2026-12-17T01:53:43+00:00",
-   "topics": [
-    "Efficiency"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "bdd0b9a",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "VinFast's Expansion in the PH Propped up by Manufacturing, Transport and Renewable Energy",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR0tyd25Xai1oWlJ0Z0d3bEZ3ZXk3RWF1ZDdEcDZwUXhEdUdzWFVuQTZVMjJVY2RFX00xd2x5ZU00LXk2OUItSXNRQjI0X3JHcmxxc0xmVEQ3QU8zM0FWNUdNZWx5WnMwWlBOUlZkbVl3YTdFSFF6WWtZQVAxek52cTk4N2ptQVFIUEdjTU9LbzNIZDlob3JhclN5LXdiSER3d3VXeEtJTEZwdnY1a0Q4aEMtUzBCNHFRRmYxSVJRMmZWT3c?oc=5",
-   "source": "CleanTechnica",
-   "summary": "VinFast's Expansion in the PH Propped up by Manufacturing, Transport and Renewable Energy CleanTechnica",
-   "published": "2026-12-17T01:41:07+00:00",
-   "topics": [
-    "Clean Tech"
-   ],
-   "score": 2,
-   "view": "climate",
-   "id": "d493cfd",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Bae, Kim & Lee corporate research arm holds ESG data management webinar in AI era",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vb25NeEItMS1vN0g4REVPeUh3RkFqVGZYSHQ4a3lBMlh5aWVGMzN3UFRFa05jazdDeHBrREZHYUN3eHQtUjlTOGdnZzdQVzJPeV9oUU5hNA?oc=5",
-   "source": "헤럴드경제",
-   "summary": "Bae, Kim & Lee corporate research arm holds ESG data management webinar in AI era 헤럴드경제",
-   "published": "2026-12-17T01:38:07+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "baf7a70",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Amundi MSCI Europe ESG Selection UCITS ETF Acc (ESGL.L) Seasonal returns chart",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QdjV6SFFEMl81ZnVDVkdEaXdhd0ZiOUN4WmtBUGN3NHdaV1g1eVN3QUxmSDlDVG80bVFnMEVMTGV5MzJjbkxqeHdZQWNzNUhNbzdsZEF4TEJqUllZLVdzOWJzNnU?oc=5",
-   "source": "Yahoo Finance UK",
-   "summary": "Amundi MSCI Europe ESG Selection UCITS ETF Acc (ESGL.L) Seasonal returns chart Yahoo Finance UK",
-   "published": "2026-12-17T01:20:20+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "56982c3",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Vanguard ESG Emerging Markets All Cap UCITS ETF USD Inc (V3ML.L) Seasonal returns chart",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ncGNlLXFGVE5xRG1Ya0xKRlpuMW1GbWRQODNPaUREcTNIWkFqT1BNbE0yN0Y4V2I0d2NWTFZaQTNEYW11OGJhOEFjRUFUeHJQc2pWR0FmelZEbVNmNnQxeExPc1I?oc=5",
-   "source": "Yahoo Finance UK",
-   "summary": "Vanguard ESG Emerging Markets All Cap UCITS ETF USD Inc (V3ML.L) Seasonal returns chart Yahoo Finance UK",
-   "published": "2026-12-17T01:12:21+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "9a6baf3",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3%",
-   "link": "https://oilprice.com/Energy/Crude-Oil/Doubling-Oil-Exports-Could-Add-837000-Jobs-and-Boost-Canadas-GDP-by-73.html",
-   "source": "Oilprice.com",
-   "summary": "Canada’s growing crude oil production and exports, the expanding foothold on Asian markets, and the new federally backed 1-million-barrels-per-day pipeline to the West Coast have prompted economists at the Fraser Institute to run models of what doubling oil exports by 2030 would ",
-   "published": "2026-12-17T01:00:00+00:00",
-   "topics": [
-    "Energy Prices"
-   ],
-   "score": 2,
-   "view": "industry",
-   "id": "aee9f0b",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Early net-zero targets lose ground in APAC, report finds",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVROR2thOW1IREw2WkZLWlNTT2RiZGVjZFkwaFhmb2p3Mm1wZkh5QWxyMmRNQmotbEFoc1ZZbENySndWOWNucndKVHhQMTVmUDc0azl5LUZ2bmVDcE9Hc1hrR2JYOGhxaXpzZzRfUWxPa0hnWlppdjE3UHVtZ1lpZkJWMFNvcHMybENqY2RVcHFRcVczWGEw?oc=5",
-   "source": "Asian Business Review",
-   "summary": "Early net-zero targets lose ground in APAC, report finds Asian Business Review",
-   "published": "2026-12-17T01:00:00+00:00",
-   "topics": [
-    "Carbon & Net Zero"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "ebb6ca7",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Net-zero goals lose out as 68% of APAC property firms chase revenue",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNmdPSE53c3BLTHM2WXJKSktiSzRub2FSbFg1V0pRSUQyT1dYLThfeXhxTGNLQldzTURjeGl5dzhSbUEwLXh5ZW9DZlNWOXhCbEZVMVZNSWNBOEViVFlaSEdKOHh1OVRrTWJRTnNlU25ONW5weUlBaTlCcDhmMTl3d0lWUXUxOFhHR3VlX2ZZUG5RbXRHaFc4WVhtVjVMUQ?oc=5",
-   "source": "Asian Business Review",
-   "summary": "Net-zero goals lose out as 68% of APAC property firms chase revenue Asian Business Review",
-   "published": "2026-12-17T01:00:00+00:00",
-   "topics": [
-    "Carbon & Net Zero"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "298173d",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Electric company to present report on transmission line project Friday",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVW50cDB6Nnkxb3BHYnlOeS16ei11UUVoT0NrcFNQUVE2dDhTM28xYlZ6aXk2d3pudGlmM2M5cl94NEJlcXBHalhzeGJ0ZGN0ZmU5ejlsVzJkajFnWE1vR2xwek9WZmJTTVZVMVUweTBDbzVqc05jNG5FeVVtTUY5aUtNazVpSVdLWDZ2V0xRbTh1bGZnWWNpUFZ5X0FCU3MzWFlKeTlpN3RyeDVnWDU3N3lfYVgxdEtfbE1tWnhKSUxLRVMyblA4THMzdnJ1Q3QzOENBU3RPNnI0QXFqc3AtR1lTZ2lwcTh4ZmxiaE9R?oc=5",
-   "source": "The Journal Gazette",
-   "summary": "Electric company to present report on transmission line project Friday The Journal Gazette",
-   "published": "2026-12-17T01:00:00+00:00",
-   "topics": [
-    "Storage & Grid"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "a9b4eae",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Fosun International Retains Highest \"AAA\" MSCI ESG Rating",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTGFXRHRxa3JMMU5hbnFfaklSZDEwNjJBcWlHdjBZNEt4SHYyOVZybWc5Z3BtaXZBYjR3ZG9KSUVrRnhnUDBybDF4dW1DeDR4SDlFekVYXzVFU3FyQjFqMFN2bUJNX0YyTll0cUEzRHVxRlhpZi00NXg0cWtEV2hobllfUW1ONmxGRnlUUlotMnRXMURSTzVqNWt1QndTVWVrdTItN1BRR1lna3F2Y3prTXNLOHJZTzdhNlBtZ2tEMUlkRlF6T3pkN093?oc=5",
-   "source": "StreetInsider",
-   "summary": "Fosun International Retains Highest \"AAA\" MSCI ESG Rating StreetInsider",
-   "published": "2026-12-17T00:47:42+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "bd5b524",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "NYISO Offers Insight on Rising Wholesale Electricity Costs",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUW5XUzljTHRzVDhudzNGcXktWGlCdld2Vm5OV3Nsd2pveG9JX0NZak1HMEU4M0E1M1Fna2ZTQWJoTVpQOGNBcmVXZHFqZXVJTjJWZmJXWUtkWURwamNXa3diOHBDUXdXTURpSk8yY2V6U3JFVHY3RlNmSlZsajU4NmFfRkhOZXNDX0cxRFVJNzhRT3Zr?oc=5",
-   "source": "RTO Insider",
-   "summary": "NYISO Offers Insight on Rising Wholesale Electricity Costs RTO Insider",
-   "published": "2026-12-17T00:45:27+00:00",
-   "topics": [
-    "Energy Prices"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "43be93b",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "8 States With the Highest Residential Natural Gas Prices",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRThSUjRPNTV0aFVxQnFDelRQRzhxVXJaQXlfc2ozMXUwRGJiTWZKWFUyMzdITUJLRG9PMnlkRlkwNU1LT1pNbWFGMUxWTE9KSy0wZWRBcFNidWZzbWE4UVRMR20yYXdpRndOd3hJZmN3YmVOYm10aE5hVUJDQlFybVdMTHJ5NzhOT2kzM1FGR04tZw?oc=5",
-   "source": "FODMAP Everyday",
-   "summary": "8 States With the Highest Residential Natural Gas Prices FODMAP Everyday",
-   "published": "2026-12-17T00:43:46+00:00",
-   "topics": [
-    "Energy Prices"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "6b78457",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Proposed Los Lunas micro power grid project sparks transparency concerns",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQi1NdnVaX3dtWHJjOW5rYjVrQkl0b0JTT19GN2pCLTlIZHk5TXRkSDFRNS04Nnp1aEhFUjNMVG1aN1Y0SlNqRW1naHhmc2F1N21iQUUzcWxNcmZQR0JmMjlLSUkwUEtLbW9fbFMyVjB2a3V0eEN5Yjh5cmxfNU9mLWpzR0o5TVBZd3VNeUFCWi1aTFVtTFc3Q0FsY09lZnRvSVFzV3NmWnQwRGE0a0dIYjJneU4?oc=5",
-   "source": "The Daily Lobo",
-   "summary": "Proposed Los Lunas micro power grid project sparks transparency concerns The Daily Lobo",
-   "published": "2026-12-17T00:36:00+00:00",
-   "topics": [
-    "Storage & Grid"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "3677ead",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Nigeria suffers nationwide blackout as national power grid collapses again",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdnY1S0ZHOGJRVUVKNWxyODhpRzFzT3pKcUEzNHp5aklpMVlYeDlONUZRdmVBUVY1OUYzcTdueUk1RmFidDhieXIzckRseDJ2YWxCWEJXQzdPNnNlSzROR1hiel9kWFZHem5ZTVk3V1FDSmFiLWJhM0o2VEVKWXNEWTJCS0E1WUQtLTdiakNmV0J6V2VOd3JwSWNzUTZzbURvOGpTR1BBZDEzeE5wQnFteDR30gHCAUFVX3lxTE5TMjlzekt1ZzlIblVLMnV6T3hBV0g0bmhhakNXdEZSZ3AtX091c1U0OGJGeW1QTUtRR1VOek5lTWRwX0lPdG05VFlBOGtEa2IweUlGQlBhZ1UxWVJpRnlXM2FmQ3RtUXB6NEZJTHBuMER1NGVQSGlSSEtjc2NlTm50eEFLT2RhVTh0bkpoNk5uYW1uVExKb2RtSVFZek5HZWx4Q01tVjFKa1Q4eWdxZ0t5MG9XVDhlVGNrbG5HQ1l1WFhB?oc=5",
-   "source": "US Muslims",
-   "summary": "Nigeria suffers nationwide blackout as national power grid collapses again US Muslims",
-   "published": "2026-12-17T00:34:49+00:00",
-   "topics": [
-    "Storage & Grid"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "aa1a716",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Treasury accused of hiding $9 billion disaster loss to support net zero modelling",
-   "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPSUhhQzZ3NWt3Um9HUE1lVUE4Z1dhU2FLMzlFSTlaa2RhaFZ1bzRLdjZUX0hfYXVrdERJSU9UQ0hZRUJiZFJTNllNU3lzbG1mSkRYZnVRMjE2YkI2Mm5MbjNzdlV1ZHg4cFZHeWFKaFEwY1dEOFhLOHMzT2RDdU51R1NsVGhIUEw2cGxWMmhGOXZ3OHo2V2hBeGJWSDVLZ25aakduelZLU0dXSEZFN1U3WnlwdVlqMEd5WnRNS1B5MmhKaFNiemx2d3Q3djI2MnhRNXQtWjZRWUFFRFBnZXhqdFVNeWdzWktuQ0V1aHVQeVJ2UEZ1TWtSdDNNazNWQWMxMXc2ZXpHX2kwam9uVlQ2eUo0NEc2bm9HOHhwWVU4VWc1eTZnMUVCUUhvdmFOOEQ1UjRiN1ZrbEx2Zmhjc0xLcGpkXzY2akdtYzcxSHJzOHhjRFRsMFp0QUVZMXRHOHfSAeQCQVVfeXFMTWNHSThaNlBwYnNNMTdjV3VIckp0MnlSeUpkRXEzVzB2dnN1bElZdWJsU2cwTGF6akx6STBqZHVtZVdkUUFKQjRYMEwwRWc5NjR1d0thVzVpd3lxTVg1RDVnVGNRb1hGWDBBS3BvTWp1cmlxVFlodWdFZGZwMThsTEUxUl91X3R3TEo0RkhkZnpIbEk5aE5kdUpCakRUdGF2WFJIdkswbnVBbHc2aTFHZlZ1RHZ0dVZpUGtqclpNWmdzVW1ZSjVueTJVRlpUSmtrNGlTWFRIdENiMWpRaGl2YjVaZGJSNnBkV1llY3lZZUhUQ0hDTFFyTGR4T21Ub085M0NrOWM4NVdBZEJqdnc2U0dxUVJKUm5RSVl4eTRmZ0Jpa0ZYdnc4V2EwSUE1OGFaUUpjZm1NcUJQeC1fcWhYYTNTcXM0WXZScEExNE1HSkw4eC1EeElOUS1CR3lkUzM1M2NRQmg?oc=5",
-   "source": "News24",
-   "summary": "Treasury accused of hiding $9 billion disaster loss to support net zero modelling News24",
-   "published": "2026-12-17T00:31:02+00:00",
-   "topics": [
-    "Carbon & Net Zero"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "842f221",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Gov. Moore Asks Feds to Give States a Say in Power Grid",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa0I3TmlObGJhMEkzQmpabjB3NnljdDM0MUcwMmU5V0hKYzJIdmVtVlRoOGg3bGRqTl9fTTZvQnRiNkJKMnFlM2N3bmxsZUFkaUg2cVU5emNDWUZMTzR6Y0pwWHdvUjNUVVhGektLc1l1Vm1NZjA0eW1Wd0VRR3lZVktBOTE5dmo4MzMwTjhWV215U3J5T000cmNFSWdUa29pWEY3Xy1mRTY?oc=5",
-   "source": "Eastern Shore Undercover",
-   "summary": "Gov. Moore Asks Feds to Give States a Say in Power Grid Eastern Shore Undercover",
-   "published": "2026-12-17T00:30:52+00:00",
-   "topics": [
-    "Storage & Grid"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "81d93de",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Am.ETF-A.MSCI USA ESG BTR.UETFB (LYYE.MU) Seasonal returns chart",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Idm1tTTd2Y1RlbTg3WTdLTndwZTcxa0J5TEtDekRqQkk0RFNaV1kxSm1lcWwzWlMwTVFtV0I0WW02bFREWUdwdUFNbmpHakZvUkNQcmJPTE9JM0t4TE9VRHdCTEdxZw?oc=5",
-   "source": "Yahoo Finance UK",
-   "summary": "Am.ETF-A.MSCI USA ESG BTR.UETFB (LYYE.MU) Seasonal returns chart Yahoo Finance UK",
-   "published": "2026-12-17T00:28:49+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "a1d8d1a",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Morrisey, Spanberger back power grid operator overhaul",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR2o2U1pWQVlnYWR5T1RzOHdmUl91eFVJa2x4bzc1SG9YelNCTDlVOUhCMEpjRk9wVkRXNkIzYjJJODJXVW00RFo4N1YyWTBHbk9XX2VUR2RCeU5RbXc4M0U0ZkpaNTdtenZRbEpGVWloSmNNdEhTUFNhaDFEMG1JTHRvajdIMEhEOVMxZF85ONIBowFBVV95cUxPSndfT1pfTWhVREVsNjFjc2NVTUtBY05oRFBUMGdEeG1xN3lyUVZMWHVxeUxZd1JiNWFIbkxWQ21TREJCMVZpUzBRYWVMOXM5TUJRQ0QwSVliaU9qT29NNXRBN2J5dGU2eUJSYTVVMEIxTGpLVXVaT0ZRb0FRN0RDMmZjVWsxQVg4X3doRU5PcGlSblJaNjBXd0RPMzc3MUJQbVdr?oc=5",
-   "source": "WVVA",
-   "summary": "Morrisey, Spanberger back power grid operator overhaul WVVA",
-   "published": "2026-12-17T00:25:00+00:00",
-   "topics": [
-    "Storage & Grid"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "a70454d",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Kalamazoo seeks community input as city develops rules for data centers, battery storage facilities",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaWdLb2kxbWIzSlpXam1QSFhHUG4xejdfS25Ra0gyQ2dlUkUtR0VwZnN4VDRNUGV2TFluQ1I0THNyTmRQUFE3QnhlYnJVQVNmVHNFSE1nc0xuMzBLMWV4Nlo5Um9PTGdzZlRfUndRdUFzcThESHBRUTVWay0ydlRuSngxNDFlUXJXSWtwZnBOenEwU2ZPSVRZaGJyWEdjclNUa1F4X25fOW1LOUp0Zzk2NmRjNnc5ZXQxbnNUazh6bUZicThMZHFhaWFJZU5UWkhmTnNxVDJ4Ym12NGJmWW9rVk9tZw?oc=5",
-   "source": "FOX 17 West Michigan News",
-   "summary": "Kalamazoo seeks community input as city develops rules for data centers, battery storage facilities FOX 17 West Michigan News",
-   "published": "2026-12-17T00:16:38+00:00",
-   "topics": [
-    "Storage & Grid"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "4592bf3",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Culture for – or as Part of – Sustainable Development?",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNelpyTU9FbmZjQ1Z2dTJWeVZVMmRTaXFMWWFNMXdFbnMzS1BRaTZWVUgtdGVsdTJkZ3pWNmMtV3VtbGZOYWlyUmxfU1JpbmdxUkFWYk04WnB3UE9sZ0NMN1JXQURpWGJwcDFaanFzOGZ5aGw0X3R5SndFNzUzNnJFSlJsSURYNkcyT181UW8xaUllRWlHRFUtczk0YU9qQQ?oc=5",
-   "source": "SDG Knowledge Hub",
-   "summary": "Culture for – or as Part of – Sustainable Development? SDG Knowledge Hub",
-   "published": "2026-12-17T00:09:55+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "82b6242",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Six Weeks That Will Decide Namibia's Oil Future",
-   "link": "https://oilprice.com/Energy/Crude-Oil/Six-Weeks-That-Will-Decide-Namibias-Oil-Future.html",
-   "source": "Oilprice.com",
-   "summary": "Two answers due by the end of January will set the course of Namibia's oil industry. TotalEnergies has said its final investment decision (FID) on Venus, a project Bloomberg says will produce about 160,000 barrels per day, must come before 2027. It has contractor offers in hand a",
-   "published": "2026-12-17T00:00:00+00:00",
-   "topics": [
-    "Energy Prices"
-   ],
-   "score": 2,
-   "view": "industry",
-   "id": "97874df",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "MSCI EUROPE MIN VOL ESG NETR US (^750209-USD-NETR) components",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UR0lWcDFibzBTZVQ0MEwydWUtb25KZGRLRFluek9yYTRFMUowbmpTSl9FdGFEbzJjbGlud0JtR09wV2V4ekdteXNENzUwdGFHOWVqX2FTVmM0Vjh5MzUwdDhXekVhZXp4bFVIQjFYN2x4UzA?oc=5",
-   "source": "Yahoo Finance UK",
-   "summary": "MSCI EUROPE MIN VOL ESG NETR US (^750209-USD-NETR) components Yahoo Finance UK",
-   "published": "2026-12-16T23:44:42+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "1fb37b0",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "SLF (F) Equity ESG Europe Minimum Vol C (0P00000H0J.F) Seasonal returns chart",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QWU0tUEZfbU9YSFg3ZDBPdmpxSDF1TGhBYkw3Sl9FVWVzR2szZUNnRkdzSGptOTdqQ096b2lhUXJTeFpmMy0xREU5NEpRVEZpMnBsV095Znl0NGdyZmd2NVNTRzBwc21aSGpKTQ?oc=5",
-   "source": "Yahoo Finance UK",
-   "summary": "SLF (F) Equity ESG Europe Minimum Vol C (0P00000H0J.F) Seasonal returns chart Yahoo Finance UK",
-   "published": "2026-12-16T23:40:53+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "51f16aa",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "European Sr Floating Rate ESG Sel RA FIL (0P00019IMA.F) Seasonal returns chart",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vaGFYa1Z3ejg2OUZsVVhMQkxWNS13QzZUaEplanJDN1NTRURiclcxSExGQU5yMDZOQVZaV3JUbUgxcVRGSlNMWmtjTXJYbjQ0LW9VWE4tb2Q4ZXZWVnhlMXdqSEJjYjdoLWRxag?oc=5",
-   "source": "Yahoo Finance UK",
-   "summary": "European Sr Floating Rate ESG Sel RA FIL (0P00019IMA.F) Seasonal returns chart Yahoo Finance UK",
-   "published": "2026-12-16T23:36:46+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "e37ce80",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "LSF-Arcano Lw Vol Eurp Inc-ESG Sel CU-A (0P0001I3U9) Seasonal returns chart",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIRjcxdW83V2xiSV9tclFpd0pRN3dvWXplaHBTTlZvc0Y1QlRjMjNKUGtNWVNVNjhqT0ZLQ2FOMFJpbl9QczNOTXZSakNjNkpCUXFuV3ZiTEJ5dlBOckIzbGxmWTRVTkNmcEE?oc=5",
-   "source": "Yahoo Finance UK",
-   "summary": "LSF-Arcano Lw Vol Eurp Inc-ESG Sel CU-A (0P0001I3U9) Seasonal returns chart Yahoo Finance UK",
-   "published": "2026-12-16T23:34:27+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "1cee5e2",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "American Stewards of Liberty Sues To Stop Oncor’s 765-kV Transmission Line",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOS1ld3QxRjYyaFdkT0kyWC1PNF8tNzM1OHpScDlGQnlVNFNuckpDQl9udlV6WlBrZnBfMnZUa2RpQldzOEdEaEQwVXJFVExES0RoSERvWE5WTllIQXV6NUtZNEVSRnRHanhPVUp0STFIRk53UkV6UUlId01SaFFVWktSY1Rna3JWS2VVR19IRFdKWWw5VU90YW04eGwyMXdPR3Z2dHl6MGYzUTQ?oc=5",
-   "source": "Texas Scorecard",
-   "summary": "American Stewards of Liberty Sues To Stop Oncor’s 765-kV Transmission Line Texas Scorecard",
-   "published": "2026-12-16T23:30:22+00:00",
-   "topics": [
-    "Storage & Grid"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "956ab91",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "As Oregon’s Coastal Mountains Erode Faster, Carbon Emissions Increase says OSU Study",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU0FCcWE0ZzN5R3VHSHdaZjFYU1dPMkRaQWEzYllNVExfUklBazZQNlVGOS1hQURMWEZ0OWJuNjNFRFdjUTZoNjJlV0FJYmlNb3FGNXI3T1djQXZ5OHZOR1l1T1Fray1BTkdQcm5XeHQ2UkRmcW9QcWlCakJ2YldaWENEZl9MN1ZNZ3Fxb0NWaE5La1E4OEVZaU9FZnE3Rm9VbFk1cWRMakZJVG1teHdVOGYtUQ?oc=5",
-   "source": "The Corvallis Advocate",
-   "summary": "As Oregon’s Coastal Mountains Erode Faster, Carbon Emissions Increase says OSU Study The Corvallis Advocate",
-   "published": "2026-12-16T23:22:36+00:00",
-   "topics": [
-    "Carbon & Net Zero"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "033693c",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Trump's Russia-Ukraine policy under the microscope",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pbWxCemlCT0NiS0pDUHRXUk1zU2UyQy01cjJCUjFaTENCaE9aR0RtcnE1MmF4WHBsa3liRG9qbl9UVEdmMmFvMlhGWUpJQXN3YVo1OFlUMmV4aEU?oc=5",
-   "source": "Fox Business",
-   "summary": "Trump's Russia-Ukraine policy under the microscope Fox Business",
-   "published": "2026-12-16T23:20:15+00:00",
-   "topics": [
-    "Policy"
-   ],
-   "score": 2,
-   "view": "freemarket",
-   "id": "6954133",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Northern Trust ESG & Climate In (^DFEV-IV) interactive stock chart",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nX0lqVlJkUm5yc2pWeVZaNURObXdkMzlJTjQxc3RISzFlazhFa05KSXZMSFd6aU01QWN4V3hnLVpVV1Nuc0RpRjdHME1MdHRJTFJhdDF5d3RMRWh3bTdoc3pn?oc=5",
-   "source": "Yahoo Finance UK",
-   "summary": "Northern Trust ESG & Climate In (^DFEV-IV) interactive stock chart Yahoo Finance UK",
-   "published": "2026-12-16T23:02:37+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "285bb5d",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Canada spy chief says threats rising from Russia, Iran and China; does not list India",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWxqVUhBaHpfdXpLOVlsU2FkbzRhb2FYSHMzRGMxOEI4eGNPSUxIT2JMVUw5dERtc3lEdFh1RzF4cEQ0WFEwRlhoSm5Rck45RmNUUHZQTGdHTDJzRjY0a2IzS1htcy11XzlZSnRFMEVmX1ZtQTJNQnJMbUhmOWFJZy0ybDJIRVpYWXJPcUtDUy12TWNZdHlsX3hkTUNKd3ZGR3VvZk90RWVidDNMOTItcWRaNmg4cENNN1cyOHNRdw?oc=5",
-   "source": "Reuters",
-   "summary": "Canada spy chief says threats rising from Russia, Iran and China; does not list India Reuters",
-   "published": "2026-12-16T22:59:15+00:00",
-   "topics": [
-    "Policy"
-   ],
-   "score": 2,
-   "view": "markets",
-   "id": "1cadc8a",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Northern Trust ESG & Climate In (^DFEV-IV) options chain",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12RG45X1RPdGFtMFlxNnBaZjl1R0ItTGM0LW8zVzVDRjJubW94VlJiN2FOX1hMOXk5VU9nTndGMDJ0OG95bFI2MUN4M05RWmxoS3ZIMFdXOG9LU1VBelQtQ3VZd3M?oc=5",
-   "source": "Yahoo Finance UK",
-   "summary": "Northern Trust ESG & Climate In (^DFEV-IV) options chain Yahoo Finance UK",
-   "published": "2026-12-16T22:54:10+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "9a0d7c0",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Northern Trust ESG & Climate In (^DFEV-IV) latest stock news and headlines",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44aElpNXVzekk1N01YRHg0QllCVnZ1NndWbU5GTThEZ3k3eVlXTXdYUmpDOGVaTzU3Z3lLRFc0RU1SaDJLMWRwM1NadFdEeG9HUU5zbnp2VThFLXFXTUtpSQ?oc=5",
-   "source": "Yahoo Finance UK",
-   "summary": "Northern Trust ESG & Climate In (^DFEV-IV) latest stock news and headlines Yahoo Finance UK",
-   "published": "2026-12-16T22:44:37+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "f04e1a3",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "US Air Force puts Sentinel nuclear missile cost at up to $185 billion",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN2pyaDZqbWQ4OGpobUs0UlhVX1ZmZmtmM0FBQWZmZGpJQTM3d1dRSW5MMkxiaFBLS2tQX01lVnRhSVY2anN2Vi1NNlNKU1pEYi14ZXpxU1Babk9DdHFOMWZLMjIxeGRLci03aWlrTjhnckxYb1hKRnBmU2xxdFpLaUtaa3l4eThLTmU1LTFhTFdqYmpzbHBwdjBoV2tKbEp2OFVEcThhemNVSGRxRV9OMGhfczZBcjlVMEpxcDJHbkZWVTQ?oc=5",
-   "source": "Reuters",
-   "summary": "US Air Force puts Sentinel nuclear missile cost at up to $185 billion Reuters",
-   "published": "2026-12-16T22:44:15+00:00",
-   "topics": [
-    "Clean Tech"
-   ],
-   "score": 2,
-   "view": "markets",
-   "id": "27daeca",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "New York expands Empower-Plus program for heat pump switch",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNXZCTmwzYk5yVTE5NU9fNjlsaGVJQ3RlZmFMWVJNUzBPZFkyTmRXZ2taVnNIa3Z2WUVXMHc0aGRvNEl5YlRLY1VZV1o5TV91Zm8zUGhuOTI0MWdqeWZxMDVCWmZSUFZyODc0emFkUk94UG50Q2loQXhXQTg3RExpWjEtUTJ3c0FGb0hFRFVPVUPSAaQBQVVfeXFMTk1MUDJuXzNfWUZfT0hhQkVLQkUzY1ZJcU5UN2lBUzRla1pDeGQ2ZTFndzNvRHdJSUJ1c05BMFFSWmJSbWhKaVV6SWVlWHN5bjFLMHROMTRqZU80MTBZamk3ZnpuX1hFNlZ5ZThkWEtjZHM2U2VGdjR1NXl4anM3SjRvWUUzVVNab0tZYkdqS2k1N3hYZjlBMHBzNjdmazNwNGc5bEU?oc=5",
-   "source": "WBNG",
-   "summary": "New York expands Empower-Plus program for heat pump switch WBNG",
-   "published": "2026-12-16T22:41:00+00:00",
-   "topics": [
-    "Efficiency"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "50df19d",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Daikin Europe introduces five new air-to-air heat pump functions",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHZiNWhnSGlWdXkxcHBnVFpTb3ZJTU01UUR5cjJ0ZkFoMTZ1YkRyeUpDUXprdHQ0OFlab0x2YUFIcWMtNnFMNnVSb1I4dWdZSWU1bEw2LWNTWXh2cHBhdVdHOUduUmdMTklibzJSYy1pdmxiM1hIOWJnZWh3UElBUFhyQ01QN0FqQ2NnOUhrWnllNmNNNFh1S1p3?oc=5",
-   "source": "Refindustry",
-   "summary": "Daikin Europe introduces five new air-to-air heat pump functions Refindustry",
-   "published": "2026-12-16T22:40:00+00:00",
-   "topics": [
-    "Efficiency"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "5487df4",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "US troops could lose out on pay raises as defense bill stalls in Congress",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZFpJeTJ2ejRBekNfb3RtMEhRMjJLSWRnd0xPRDRoU0dtcHpEWkxrNHNKcENJZThKTjIxaDJFalo1SnhkN1gzUmhzZXAzNUJzcWVsaV9saDdBWUpUQ2J3MjJSalhLUExFUzdSOFQ0eTJfY1lMZHRaWjNiOUVId0pteko2Z0tJeS1aRUVEUEhiYU5Db2pIUVRqM2haSXZYNkhPNEo5dWg3bTJDckZwcmw2NHNhOW56WE1XTkd4Z3I1bHhkbmViUnZoS25YaE0?oc=5",
-   "source": "Washington Examiner",
-   "summary": "US troops could lose out on pay raises as defense bill stalls in Congress Washington Examiner",
-   "published": "2026-12-16T22:30:36+00:00",
-   "topics": [
-    "Energy Prices"
-   ],
-   "score": 2,
-   "view": "freemarket",
-   "id": "a209e4d",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Northern Trust ESG & Climate In (^DFEV-IV) components",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5odHhDYTA0MFluVnpCaFMyZ1NaMElXMVE1V3NTTFhNUzV2N2ZFNVlEN2Y1QmtXWnVEM3ptVUVHTkRYUlByV3V5eWhSVG5adlRHbURTdS05bTdqdlExRHlNM2xBQnJ2cFBu?oc=5",
-   "source": "Yahoo Finance UK",
-   "summary": "Northern Trust ESG & Climate In (^DFEV-IV) components Yahoo Finance UK",
-   "published": "2026-12-16T22:18:12+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "09f8645",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Pitkin County joins regional neighbors in efforts toward net zero construction codes",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTy11NHloYTlJTWE4SlVqTncyVm5Bb2NWZUFuMGZUQTdqZW5uVVdoNjhCQ2JJNTFJUmhnY2lBRlB2NF9HeGxxZmdzQllhdmU2RTJKM0p6TDFnSmVXajJpM1JKU0IxRjJhbkJwX3dORkx0ZDczRVVIRlVsVXdNT3Jjekl0UEU1MWZLM3NMa2lmZkxTTG1DWGdBNWNhbURrZWJZZThvcUdaN2Z1SGdaWXc?oc=5",
-   "source": "AspenTimes.com",
-   "summary": "Pitkin County joins regional neighbors in efforts toward net zero construction codes AspenTimes.com",
-   "published": "2026-12-16T22:12:10+00:00",
-   "topics": [
-    "Carbon & Net Zero"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "9ff7eed",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "R.Power energises a 150 MW battery storage system near Toruń",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR0wzR0JuSW5Id1pVSmQtbmFxZ21pWUNKMzZVYTlRcU5vUURMam1KVXhzMGVzWi0tbS1kT0RUb2k4dkc2My1jY0wzNFdZU0h3SUw0S0wzV19VWEt6NlNEb05iNzlqeDNFSk1qeUhzVkNoS25TVUVld2tNLTNsRUZZMHIzQkRsQkM0Y3hIOHBB?oc=5",
-   "source": "energynews.pro",
-   "summary": "R.Power energises a 150 MW battery storage system near Toruń energynews.pro",
-   "published": "2026-12-16T22:02:05+00:00",
-   "topics": [
-    "Storage & Grid"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "cf07d01",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "What will Gulf battery storage have to prove in 2027?",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZkVDZnctREFHWEpabkVyQXRUcW9keE8zb3ZqeG1MSXFqLVFiSnpYOThjWXFHZkVoNUk1YXNQajF5TnBhMzBfUXBKV3cyY2M2THdCa2NXekNhTVVYU0RuUTRsaFdSTExYY2p0Q0hHbXVvNGFYWERHbXVJYWdOM2NZWEU0R042YTVGZHZWWThNbkF3d3QxQXkyYTJUM0ZoX096QXY4R1Z2WQ?oc=5",
-   "source": "EnterpriseAM",
-   "summary": "What will Gulf battery storage have to prove in 2027? EnterpriseAM",
-   "published": "2026-12-16T22:00:00+00:00",
-   "topics": [
-    "Storage & Grid"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "08ca5bc",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "DWS ESG Euro Money Market FundI (FKN5.HA) Seasonal returns chart",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1adzNuV1lnOWU4Q3dIS1RNdjgybGNYX3dJWDZyVXA1Wk0tRXlBNmZWTDlyckFTeDdOanhpSlU5TGhPVXQyNHhLdzZUODdob2NORW51RUEtZjFVYTNUbENfekk0V0UxZw?oc=5",
-   "source": "Yahoo Finance UK",
-   "summary": "DWS ESG Euro Money Market FundI (FKN5.HA) Seasonal returns chart Yahoo Finance UK",
-   "published": "2026-12-16T21:57:04+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "0215ca3",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "L&G ESG USD Corporate Bond UCIT (IE000NA8E2W0.SG) company profile and facts",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2aW1FOUpKSDd3endsZ2tnVk9xVmJGRGxoV1NnYlRwbk11YnBFUFFVVHlqaTRFZGRxdTJPdi1nMmpFQkJqMmljQ0s5c3VJUzJ4ZDIwQVNiMFNnMjV6b0JyS3UzWGRuRWFOdzM4?oc=5",
-   "source": "Yahoo Finance UK",
-   "summary": "L&G ESG USD Corporate Bond UCIT (IE000NA8E2W0.SG) company profile and facts Yahoo Finance UK",
-   "published": "2026-12-16T21:56:30+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "a284604",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "S&P EuroUSAJapan 55/40/5 ESG Se (^SPEUEPET) Latest Stock News & Headlines - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWc09HNC1vMlJoQ1R3bnRGQ0dpNXlzRTNfU294Sm1ZVEZCa1BoY0N2Z3F4XzVqN1pqQlhNS2dQMUVFSXVpQUFObnhld0JGejZHbEZaMlhac1dkcmk3OFVaOU5R?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "summary": "S&P EuroUSAJapan 55/40/5 ESG Se (^SPEUEPET) Latest Stock News & Headlines - Yahoo Finance Yahoo! Finance Canada",
-   "published": "2026-12-16T21:56:01+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "9d9f7d0",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Top Battery Innovations Stories for 2026",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYkE4Y1dpTW9iYWZZT2FlcU1uVVBfMFpEdkhpVmtLRWtGLUFEN0twQ01yQXdoNHloc0d1TjNaZFo2VEh0dENmTllnckRaRzJLNTZLZ1BiN2VONjEzM25VU2ZjWm9oZ1daelhHRFRWQ1JqX0ZpNlJELWVMMmxXN0NWME1qaDZzd24zMmVhNmVsaXFLcmFTRnVwSGc3OVZUb2dWV2VlZXAxZw?oc=5",
-   "source": "EnergyTech",
-   "summary": "Top Battery Innovations Stories for 2026 EnergyTech",
-   "published": "2026-12-16T21:53:57+00:00",
-   "topics": [
-    "Storage & Grid"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "c12ceee",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Tunisia: Companies awarded at Energy Efficiency Grand Prix",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMENJVW1ZSjZCYkJFR3pPYzJHbUdTVWJvSE8yZHJHY1Yza0dVclljSzRGcTNaMTZzQlB0akg2UlRHRHp6VlBSNHZnTWpFdUdhRzBYeUhzRGJ1bG1EOERLbzNxQWdvZDFPTUdSQlA4bmZHdzVZYnV5ZjJkYl9XcTVfOTVTaTltU1VraXdMWko0TVFTVkI2U01JM0hlS3hiVWZpTnVBc9IBqgFBVV95cUxQRUZBTmFFQnN6YnI5dnJhaWZjdzZBRkpaVzMzVE05Mm1vbU5mbkpjZmFtZEdjVDVCR1lXY1pxYldzNHJVbU4zYUlmRFZHNUphRnFOb01pS0VBZm5PYVhhaXIxWDROWlduZXhoWDdRZUN3NmRpY2JvZm5NaG13aUFUeXJ5eTRxUHdwSFY4VTVoeGY0WEg3R0hBRUpsR2FCcURVRmdiRXdTZXFvQQ?oc=5",
-   "source": "Nessma TV",
-   "summary": "Tunisia: Companies awarded at Energy Efficiency Grand Prix Nessma TV",
-   "published": "2026-12-16T21:47:00+00:00",
-   "topics": [
-    "Efficiency"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "074c219",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "BYD’s new Qin Plus EV is bigger, offers more range, and still starts at $15,000",
-   "link": "https://electrek.co/2026/12/16/byds-new-qin-plus-ev-bigger-offers-more-range-still-starts-at-15000/",
-   "source": "Electrek",
-   "summary": "BYD upgraded its affordable electric family car for the third generation. The new Qin Plus EV offers more driving range, upgraded tech, more space, an upgraded suspension, and still starts at around $15,000. more…",
-   "published": "2026-12-16T21:40:25+00:00",
-   "topics": [
-    "Clean Tech"
-   ],
-   "score": 2,
-   "view": "climate",
-   "id": "9b99089",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Milford planners OK plan for battery storage facility",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdmJ2SHZtNGZNeThxMjdHS3NSYm1UZ3FxYS1Ob0lhSVI2dDVlcElvUjM0YWlBX3d4a2YtUEZoUmdwd1RkZHZGOEJKODFVd3phWHIwcF9kb2JkYUxNUGRZRHZGWXZYajFzaXlWVzZvVjZNdkFiUUJ5LUpMWjF2VVRSYVRXNUhrN2JqeElxLWVoUDdMUHktTkdWbEduWUcwWW9RNjFwcEh0Mm9UNlF1RWNZ?oc=5",
-   "source": "Bay to Bay News",
-   "summary": "Milford planners OK plan for battery storage facility Bay to Bay News",
-   "published": "2026-12-16T21:16:26+00:00",
-   "topics": [
-    "Storage & Grid"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "01f5def",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "State OKs $658M in incentives for 5 battery storage projects, including ones in Woodbine and Vineland",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUk9NZUxYdmEwSTJ1OHQ4N3ZSWDgwaWd1bzR6U0FZU01vbjZWODBmWi1HSFR6NDZSUlJuSi04Z0hvLXlBdlpSdkxKNWFqeVJxWUY1eUNHQXBydm93U0F1RndyOFNUSkVGTENZM2NVdFRuRDctak1yM3hZenRJLU5mbDJzaWdOWEpLdEI5X3A2azJ5SnY3dlIzMzdZTWZrRXNYN1pJd3VSand1d1l0SkFv?oc=5",
-   "source": "Press of Atlantic City",
-   "summary": "State OKs $658M in incentives for 5 battery storage projects, including ones in Woodbine and Vineland Press of Atlantic City",
-   "published": "2026-12-16T21:15:00+00:00",
-   "topics": [
-    "Storage & Grid"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "eb9ccfd",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Post Holdings Issues 2026 Sustainability Report",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOEZKZVZOalN2SUVjd1YxYzB2bGtvWEFrUUFJUm9XaHBTMVU2OEl5ZTBsVGRvSXFZZWk0WGx6ZmhVbDAybm5rdmVVT01QOEw3Rm92cURvVWlZMGQ2dVNFOE9faE5vM3BqcFVlZDlpS3JwZjI5YWV3TVlFLVlOWGpJZjBBZjZtOHdKU3M3OUd6TnpCSXdXdUZVZ01GTWJEdTFwZ3VqejNEM3Z2SVBw?oc=5",
-   "source": "TradingView",
-   "summary": "Post Holdings Issues 2026 Sustainability Report TradingView",
-   "published": "2026-12-16T21:15:00+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "feefc52",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Planned US data center gas plants surge 76%, report says",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcWlOdUxGRVEyQzFvbmJITVNrVjBGRDhSY0lzT3pjeU5ud2dDUmtOdlRyZEZ4RFREY3VUMWZtOGd1azBSajQtTW51OUs4RmFxV3p6azA1b0hzVlNEaGJwNVVNa2t0NDlrMWtLS0tXSmRILUlSYTczNmkyQ0JFMHpNaUlxQmN2aUFFN3VtOTI2RFpXVlNmNnhjTTZpQVVIMlpUQWp3SmxtQ3FPa1k?oc=5",
-   "source": "Reuters",
-   "summary": "Planned US data center gas plants surge 76%, report says Reuters",
-   "published": "2026-12-16T21:13:43+00:00",
-   "topics": [
-    "Storage & Grid"
-   ],
-   "score": 2,
-   "view": "markets",
-   "id": "482ee5c",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "BNP Paribas Value US ESG Gross Index (DE000SL0D6F6.SG) Seasonal returns chart",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EM0N5UHd3eGl4Wk84dEdvU2JYMEkydVhabTVDUlRBbmFzVko3LVlFVGwzNU1yYkNNWlhLWEtMYXNQeEgwT0dvbVl2YkYtTFJMeERNcE9UY2VKQXFNN1M5ZGZ0a0lVMERBRlZnMDByRWE?oc=5",
-   "source": "Yahoo Finance UK",
-   "summary": "BNP Paribas Value US ESG Gross Index (DE000SL0D6F6.SG) Seasonal returns chart Yahoo Finance UK",
-   "published": "2026-12-16T21:13:00+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "4c88879",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Hamburg battery storage project moves through environmental review as safety questions remain",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY3RaV3hoc1NfZm4teWh1UXFuOGZNaHVXNm16ZWZWMWxCNXYxZG9JaEtMalcxZnZMQzBDeGZTd0FFUDZYT2JDVlNybGUwb3B5b2RzeUJLX2w4ODBscEhBbzZvNTN1Q1JydWl1a1NuNk1DMTBKb3c0ejgwaUdLSzFhc0ZZMDJDM2hLVXNxVGhDNHE5ZUJmOGpVMVpUN0c5czRIb0ZYenpVRThjUG9sTVJhdHI2Zy1WdGRWV2hXemRRVmN4Nlh5T1N6bmRB?oc=5",
-   "source": "WKBW",
-   "summary": "Hamburg battery storage project moves through environmental review as safety questions remain WKBW",
-   "published": "2026-12-16T21:10:00+00:00",
-   "topics": [
-    "Storage & Grid"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "21e86a0",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "S&P EuroUSAJapan 55/40/5 ESG Se (^SPEUEPET) Forum & Discussion - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByUVNzY3JLMEtxa2VmVTRzZTMtbW9ZcDJRNWdvdlZCM2w4VHJmZXZxSnd6ZWMwYjA0NDZPX2QwV1doZnA5OGpaNko3R3RDekhVRjhHNXlnOEFvRFJlcktGRW10M1VVMkhY?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "summary": "S&P EuroUSAJapan 55/40/5 ESG Se (^SPEUEPET) Forum & Discussion - Yahoo Finance Yahoo! Finance Canada",
-   "published": "2026-12-16T20:57:55+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "602fc7a",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Chevron wins Texas regulator permit approval for data center power plant",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOempqU0VyZ2tLcXYyWEJMbUFFT3lWM0VPdEY3VV9nU3FZTXQwYnZtUE85VVpvMU10ZWpGdkFaX2g0Z21sYWlIaE02QVlpZlQzeGhidXcwS1Fyb09oeFRDWjk3LUJSelR6azh4d25VQjRMZ3JzVTJYNVBPQ2xrdHZ5NmNNSVdWZWd5bFlFT002blRSR3FEbmdjMm9ha212RFpkMm1CRE1rT3gxa0djN2lPdmlyX0ZEZ1VfVnlWcw?oc=5",
-   "source": "Reuters",
-   "summary": "Chevron wins Texas regulator permit approval for data center power plant Reuters",
-   "published": "2026-12-16T20:57:46+00:00",
-   "topics": [
-    "Storage & Grid"
-   ],
-   "score": 2,
-   "view": "markets",
-   "id": "63259cf",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Net-Zero Hero: Alex Wild",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZm9CdUNrYUphUUVCWkp2bTUwNXBjYjQwejdFRzYzNlBCMi1vVlRwLTZfdTNzQVZ5Z1pSbnFrYURtOXhQUkdXWXE0YWFtSHdYbVFFczhib2xvN2taQlVxWmEzWTBNdlJxajBXaHJFUUNkeS1tWkNzQVBzZkVySlZwNEdreXlpTzV3OC00?oc=5",
-   "source": "City of Austin, Texas (.gov)",
-   "summary": "Net-Zero Hero: Alex Wild City of Austin, Texas (.gov)",
-   "published": "2026-12-16T20:57:17+00:00",
-   "topics": [
-    "Carbon & Net Zero"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "5a70dc3",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "L&G ESG USD Corporate Bond UCIT (IE000NA8E2W0.SG) performance history",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRaXdOaUg5cEY3TVZSdU8zV3Q4MHZ3dlM1Q3FfYU5xcThNd1QybU5PZC01Mloyd1laa0ZDbmttMHZxN1ZiX1N0VVI3cDA2UkM0MU1Dbk55VElhT3drNFhUeENuTG0wWnNUSzNTaTQ0RGQ?oc=5",
-   "source": "Yahoo Finance UK",
-   "summary": "L&G ESG USD Corporate Bond UCIT (IE000NA8E2W0.SG) performance history Yahoo Finance UK",
-   "published": "2026-12-16T20:55:23+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "b2ae4f6",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "L&G ESG USD Corporate Bond UCIT (IE000NA8E2W0.SG) Seasonal returns chart",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QcXZDX0c5NUw5V29mQ2lORmlzMzIwQ0JyNXpKNHp0MktNdGV1ZFprOFRvenNjUFJlYnhIbEhoaVBWX3BjbkxNSEhnTXZaMmtZdGhVQ213UXNLQVN2ZTNZNTVIUmdaRXNSYjRjZ05xWlM?oc=5",
-   "source": "Yahoo Finance UK",
-   "summary": "L&G ESG USD Corporate Bond UCIT (IE000NA8E2W0.SG) Seasonal returns chart Yahoo Finance UK",
-   "published": "2026-12-16T20:55:23+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "e934876",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "W&W ESG Strategie Aktien R (0P0001OEW9.F) Seasonal returns chart",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3eEZxb1NoRjRUcGhKaXozQ3c5WVRzVXFoclFZb1Vwb1ZsZHRTcXNMaVNsb1JJLVpXYVJSQzZlQkIybnFZSUNyaUZXeUctRlRQZmRldm5UcU9JX05vb0RBMDltRXJYamo4aVpTVA?oc=5",
-   "source": "Yahoo Finance Australia",
-   "summary": "W&W ESG Strategie Aktien R (0P0001OEW9.F) Seasonal returns chart Yahoo Finance Australia",
-   "published": "2026-12-16T20:55:19+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "c0e09f2",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Largest US grid operator's use of emergency actions to keep lights on reached records in 2026",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNS1lTUV92U3pYSk9tWHZDenlyemtsQVpReVFwOXVFU2FPaVV5aHYtbi03MHhIUHRLei01UzB6XzU5TVRoMGpNUE1yQnNGeU9Vb29jR0w5Q1hobnp1YnNMbkhhamFHLVFfUDZ3SGZvZWxEQmlFcVZvVkZpeUFlb211dXBLVThjWWJUZnJ0c1pGVXdTcHpqdWNYQ2plZVI1eTIwWF9JWVI2WVJpcFJUSDc3d21fSlo1c3hnbTNUSGhpQ1RNTHNVU1NzREpaXzY2QQ?oc=5",
-   "source": "Reuters",
-   "summary": "Largest US grid operator's use of emergency actions to keep lights on reached records in 2026 Reuters",
-   "published": "2026-12-16T20:55:06+00:00",
-   "topics": [
-    "Storage & Grid"
-   ],
-   "score": 2,
-   "view": "markets",
-   "id": "26e65e8",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Xtr.(IE)-MSCI Europe ESG U.ETFR (XZEU.MU) Stock Forum & Discussion - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRM1VYSm1QNGI0d3hJajUxMm10dUgyX2ZYMERjNmZwelhIejRISU1MNE81MmEwX3BBZ1hIVG1LNFR5eUhIUEw0a1Rkc0JkM0F4NE5jd082SzA0SWktMElaRHhGbw?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "summary": "Xtr.(IE)-MSCI Europe ESG U.ETFR (XZEU.MU) Stock Forum & Discussion - Yahoo Finance Yahoo! Finance Canada",
-   "published": "2026-12-16T20:54:34+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "dcb016f",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "A 2003 Silverado HD Dumped 6 Quarts of Transmission Fluid—Now It’s Rebuild or Reman",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX0dPelR2T0ZpRTIyV3BpUDA2VnZqM3ZlU25lT25yR2dSckZ1amNKTUk1NnM5UlBUN1B0aXZWMVo2b2FsSm5fcXVsaTUzVXNfdGlaQk5lQUpFeEp4LTIwZzdKcE9xWjNxMndiMzdGaU9lVFRrckRranRfVF9EempZZ2tfcDhiMjY1Nmlsa1Y1d1lsTVJ6WFZpV3JUckRrZVh4MU9WRGZBZ1NhcDhOYXVuOHJB?oc=5",
-   "source": "MotorBiscuit",
-   "summary": "A 2003 Silverado HD Dumped 6 Quarts of Transmission Fluid—Now It’s Rebuild or Reman MotorBiscuit",
-   "published": "2026-12-16T20:51:43+00:00",
-   "topics": [
-    "Storage & Grid"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "1532276",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "European Sr Floating Rate ESG Sel FA FIL (0P0001MEZ6.F) Seasonal returns chart",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UMVc5UnQ1Y09saExOVzdHaTdPUGlpNGhETDZmTWNHV0RURHhBeGJHMXA1eWVocE1kUUNlNU9VYkc1enhIblR5bTJWSGlzdGIxUktjYTJTcDhSdjZla1l6V3Z5WDRsc2UwMjRsOA?oc=5",
-   "source": "Yahoo Finance UK",
-   "summary": "European Sr Floating Rate ESG Sel FA FIL (0P0001MEZ6.F) Seasonal returns chart Yahoo Finance UK",
-   "published": "2026-12-16T20:50:01+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "020d9ed",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "CI S&P 500 ESG Index ETF (ESG.TO) Seasonal returns chart",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKSmQ5VnV0eVV4aHZocWw3ZUlybGg3cTZpbFZNc1hUa2tjUHBsU2J2YmxFV1BOOV9FYzFqYlFPZXlldl9HOTlDZDM0dmd0WXVBT0xZeTFpZmxPeHlQRWJDSDl4SmE?oc=5",
-   "source": "Yahoo Finance UK",
-   "summary": "CI S&P 500 ESG Index ETF (ESG.TO) Seasonal returns chart Yahoo Finance UK",
-   "published": "2026-12-16T20:43:29+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "07378dd",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Oil Rises on Oversold Signals and Supply Risk",
-   "link": "https://www.rigzone.com/news/wire/oil_rises_on_oversold_signals_and_supply_risk-16-dec-2026-185333-article/?rss=true",
-   "source": "Rigzone",
-   "summary": "Oil rebounded as technical indicators signaled oversold conditions and escalating Middle East hostilities threatened supply flows.",
-   "published": "2026-12-16T20:43:12+00:00",
-   "topics": [
-    "Energy Prices"
-   ],
-   "score": 2,
-   "view": "industry",
-   "id": "4a3146b",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "NextEra Energy Resources pitches battery storage project at Astra Enterprise Park",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYmZTaHBadmZzRDFrem12YUJpTVQ2ZWVvRjdCcWpTLUloZHoyY0Q4ZUtNRklCd21UcmlVNXZKLXJIU2tqM1V5eU0zQmhCWTc4bi0zSGlxeXNMTkNsTG5pbjN6VDFCczRiWUdfMmVYYTZGbkFhMndad19lZHhGc0pVM3N1UTVhRUVWeXZpWktHaTJTckRjTk41NHFRdUF6bTZ0azlodFg2S29WaGoxVFE?oc=5",
-   "source": "The Business Journals",
-   "summary": "NextEra Energy Resources pitches battery storage project at Astra Enterprise Park The Business Journals",
-   "published": "2026-12-16T20:39:00+00:00",
-   "topics": [
-    "Storage & Grid"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "1e15d39",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Are higher electricity prices good or bad?",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQUlXNkVDMVNpLVBmdWFtWWY2STRDV0wwcFJwcldaX3NSdVhFdjEyNDE4ZmJtM09mTldBVVp2d2Y1MVRtRVdhQ29IbWFRbG52eFcyem16VU1sSGdxZjR6Vy02N2MyTXI5VGdVUnlIRUx5QWpjdV9MZnhOMFpEbF8wRVBDSmZENVhYdC1sN3V3V3VLc2hmQTRsZm94Q3QtQmJG?oc=5",
-   "source": "Trinidad Guardian",
-   "summary": "Are higher electricity prices good or bad? Trinidad Guardian",
-   "published": "2026-12-16T20:32:12+00:00",
-   "topics": [
-    "Energy Prices"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "3d87ecf",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Northern Trust ESG & Climate In (^DFEV-IV) Seasonal returns chart",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yUFVOZFZFblpOVkRSYlBLWFZwWG10MlJDSnhUY1RFLVMtNGhVSzhqMDRwenYwdWdDNXQxblhRRy1pZ01RelV0SGdUQ3NlSXRXSFFmeS1KYTRVb2gyNGJyTk5aNkhRbnRiQlE?oc=5",
-   "source": "Yahoo Finance UK",
-   "summary": "Northern Trust ESG & Climate In (^DFEV-IV) Seasonal returns chart Yahoo Finance UK",
-   "published": "2026-12-16T20:31:50+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "4c9e09a",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "ESG And Institutional Investors: Part One",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSnUxNTQxMVZ2SC0wenNzNXNWcy1pNUdsR0VrWTFmNG1nT2ZTU3loenNmS0xMSDV3WHMyTVRwTnpTWnFMbFZ0cXJrbzZiZzZ2VWNPcnVBUVN2a19pOGl2WVgxbDdaOE85RF8wcnJUVmRmZnJRRm5vNFVGdnZQekJyRnlkMWtsaDU4WmFmNkxVTDYxYzlESE1jYWlCTy16dHZTVHpEa3FOU0tIN0F6M1ZN?oc=5",
-   "source": "Legal 500",
-   "summary": "ESG And Institutional Investors: Part One Legal 500",
-   "published": "2026-12-16T20:22:48+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "4d752d4",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
-   "source": "Reuters",
-   "summary": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks Reuters",
-   "published": "2026-12-16T20:15:54+00:00",
-   "topics": [
-    "Energy Prices"
-   ],
-   "score": 2,
-   "view": "markets",
-   "id": "cd85ec2",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Northern Trust ESG & Climate In (^AEDWN) Charts, Data & News - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XVjdsc281S0o5NzdHUkFuRkRKMTBsSXpDeXJMWkVtSXFBamxJS0lVMDVVWmdnOTRnbWFUSjZCQlZubUdlZlo4dG5tNWxCaHZ2YWczRUZLaw?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "summary": "Northern Trust ESG & Climate In (^AEDWN) Charts, Data & News - Yahoo Finance Yahoo! Finance Canada",
-   "published": "2026-12-16T20:11:53+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "6d423a1",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Northern Trust ESG & Climate In (^FPRO-IV) charts, data and news",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sZ2RUWXhXUWhJZGZ6Y0RBV21iNkktWFhNQk1nTG42bjBaQnVZdHNTaHVvUDg3UlhYdS1iYXRtLVBQYTB4SXQ5bVBLWUFGaGZuRXRJdk1xRU4tRkFfTURZbUR6ZXhvTzg?oc=5",
-   "source": "Yahoo Finance UK",
-   "summary": "Northern Trust ESG & Climate In (^FPRO-IV) charts, data and news Yahoo Finance UK",
-   "published": "2026-12-16T20:11:03+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "7342b08",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "A long-fought plan to burn wood for power finally dies in Massachusetts",
-   "link": "https://www.canarymedia.com/articles/emissions-reduction/long-fought-plan-to-burn-wood-dies",
-   "source": "Canary Media",
-   "summary": "A developer’s 18-year quest to build a wood-burning power plant in a Massachusetts city known for its high asthma rates has come to an end. In November letters posted to the city of Springfield’s website last week, Palmer Renewable Energy and site owner Palmer Paving informed loc",
-   "published": "2026-12-16T20:00:00+00:00",
-   "topics": [
-    "Energy Prices",
-    "Clean Tech"
-   ],
-   "score": 2,
-   "view": "climate",
-   "id": "4d730b6",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "PIMCO GIS Em Mkts Bd ESG Admin USD Inc (0P0001HYZG) Seasonal returns chart",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByeFdCay1CaUpqd0pXSnJ0ZVk4TFJnazFIaVlLa1pVX2JlNVowZUhEUXpYOHhvcjJ3TnNLUGdjZGZoNjU1S2ZNZzQ0Uno3MUV2UVJLb280TTM1VnFnZEc3U0R1QUhqU2FnWWc?oc=5",
-   "source": "Yahoo Finance UK",
-   "summary": "PIMCO GIS Em Mkts Bd ESG Admin USD Inc (0P0001HYZG) Seasonal returns chart Yahoo Finance UK",
-   "published": "2026-12-16T19:53:39+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "d686f11",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Imperial Business School research on bank lending and carbon emissions wins 2026 Moskowitz Prize",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQV2NDUU5SSFNSdHpZS0xjMF9wT3ViWDk1SDRXVW5JTm5Nd3dwbG1ZY2owUGlIZkdMNnRyWm9oMFl6cU9CMUh1QS1xRTVERnRsRmJHci00YVhlamhjY3JXOXFhaXlkRlpSc3h0VFVFMmgyeHl0TS1tRE5PZVR2NE9HTGxLZ24wWGE2aWpYMU1sYlhIbjVRMVF6TUVMeFRQVWNxY3FWUnVOV2plZWFTRUJVaHpNSDJCR21Hcjd2dmRDYXAzRHFwLVNoZkZOblFQQnZLcWN0WnluZkhWWkptejJ2cE5KYWl1U2ZLZjNRSDdyNGhZZw?oc=5",
-   "source": "Imperial College London",
-   "summary": "Imperial Business School research on bank lending and carbon emissions wins 2026 Moskowitz Prize Imperial College London",
-   "published": "2026-12-16T19:37:53+00:00",
-   "topics": [
-    "Carbon & Net Zero"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "59b73d0",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Guimaras inflation hits 9.1% as rice, electricity prices surge",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS1dJbW9nWXVPWVV5RXZsZkgwemUwVEp2ME00ckdGNnBWQktQaG9RSUdwOW83Mzh3MXRLQWN1amJsMzc2Q1FjOHV3N3dLRFh5MnJpQVB0ZmxoQVI2eEdLbkpMcnRER2dsb3BnY2s3cVRMRlMxZnlRX29DM2k2VTBWblVYSE9Bengzd1IzV2gwR21WQjJ0NGN6ZnF5STcyUGc?oc=5",
-   "source": "Daily Guardian",
-   "summary": "Guimaras inflation hits 9.1% as rice, electricity prices surge Daily Guardian",
-   "published": "2026-12-16T19:34:12+00:00",
-   "topics": [
-    "Energy Prices"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "ac6e1c1",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "FPL unveils new battery project, with enough capacity to power 1.5 million homes",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaHdYNUwtS3o5QVZUdmZGcFkwbUhhOWhXYzBrTk9kcG9QYUJXMTMzZm9tUDFqRjluOUZ1Yjh4VTAtb2NPaXUzYk02djZfV3IxU0t5UE1URlBodlhWN3pzYkZ3UmNOejBGSU9EV3BUU1RYZGhDLW44RXhRbkdFTFNaZUlhN0N0RW90b2diUkVUT0kzOEY5U3dhYTRPLUo3WmhIZmUwa1BReWhWZEhyUkhlMg?oc=5",
-   "source": "The Westside Gazette",
-   "summary": "FPL unveils new battery project, with enough capacity to power 1.5 million homes The Westside Gazette",
-   "published": "2026-12-16T19:19:08+00:00",
-   "topics": [
-    "Storage & Grid"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "05a431b",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Trump wraps G20 with a $698 billion deal tally as a fight over rates looms",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oZnZtVWxtNUNaT043ZHJxWXR4djhncktCaTNEOGdHbGJCZWJTdmhQNHpJMGlJMl90Z0VrMGtQNmxkUjBBd3Q3b1cycUtkOU5GdU5VbGVxV1Z0ZTg?oc=5",
-   "source": "Fox Business",
-   "summary": "Trump wraps G20 with a $698 billion deal tally as a fight over rates looms Fox Business",
-   "published": "2026-12-16T19:03:07+00:00",
-   "topics": [
-    "Energy Prices"
-   ],
-   "score": 2,
-   "view": "freemarket",
-   "id": "41ffcc8",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "Minnesota’s greenhouse gas emissions have dropped, but not enough to reach 2030 goal, MPCA reports",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd19FMXlndzd2S3l0MUVwTENwMC1vem1Lb2lLV1RGRkdvR0hneEphRC1JSWhjdVdkT3ZhOHNnVm1scjhTZGxzQVQzN0JGdzNwT1pYWG5uNU11M2JPOFoxYndPaXRPM0xucTlDTEZtUVl5cWQ4OEJVODhhNXZ6MGcxeGNxcmtyU2V0aVE4VTZYQWtZazgzeDhwM3pVMFhGSmpuaklNY2doVTRKUkNBMl9hT1B1bWJ1MkpoRUM0YUl30gHSAUFVX3lxTFA1NTdkMDExeHZMbWxCNVV1U3BiTk4xN0xCWUpsT2V2cTczeDFUSEcxTF9EVkEyb0xzYXFveVY1RlMweUhob2xiSWhJSmI4bmFEQ3lEMi1DeEJxT09NMmM3VFE0S2ZHb1lac3BwOW1uSFRvcUtjdDQtSWJkOTdPSXVqT3JWWWRRWV9ScDZvWmtfVkRwVGhyTnNSSW8yX1V6THV6QnR2N3RheWVxRURtNDFFb3ktSFJHMzFTUTNmSjJ4Z2NjdHZQU0FJMWgta0x3SG5wZw?oc=5",
-   "source": "KTTC | Rochester, MN",
-   "summary": "Minnesota’s greenhouse gas emissions have dropped, but not enough to reach 2030 goal, MPCA reports KTTC | Rochester, MN",
-   "published": "2026-12-16T18:44:00+00:00",
-   "topics": [
-    "Carbon & Net Zero"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "61186d3",
-   "added": "2026-12-17T17:19:54.680075+00:00"
-  },
-  {
-   "title": "McLaren set out plan for ‘circular F1 car’ in groundbreaking sustainability report",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOLTFqb0tRUjg0NFN6LXNtaGVZODdPbmpqS05FMGdGX21sQWlmczFGa3VCTGlTdkdfekFDRDRnd0VVRGxINWE4TUtRNmZBMGVib0ppOWhqU2Q0SDR4MjlrVVI5b29FWXNFRGR3REhCYXF3WUZuQjF0XzR4MkZIMkJDc0FHSzJ4Wk9oWUxtMGJCWnFIUTBxc1JSVGlaOWE2Z0pjUkdtcnJ1Skg3VnpxYk9tcjN3SG90bFB4Szl0SFpOMGhZUWxwLWxZd0hTdkdFdjNpcVQxeGlXRkRaZ0hWblZWSi1tSQ?oc=5",
-   "source": "Formula 1",
-   "summary": "McLaren set out plan for ‘circular F1 car’ in groundbreaking sustainability report Formula 1",
-   "published": "2026-12-16T18:38:40+00:00",
-   "topics": [
-    "Sustainable Development"
-   ],
-   "score": 2,
-   "view": "general",
-   "id": "c29ec92",
    "added": "2026-12-17T17:19:54.680075+00:00"
   }
  ]
