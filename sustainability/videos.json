@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:41:11.100443+00:00",
+ "updated": "2026-12-29T19:08:10.460720+00:00",
  "videos": [
   {
    "id": "ynwO06nWgkg",
@@ -34,6 +34,13 @@
    "title": "A Gas Leak So Big They Don't Have A Term For It",
    "channel": "Climate Town",
    "handle": "ClimateTown",
+   "kind": "explainer"
+  },
+  {
+   "id": "wYBW55R_zdw",
+   "title": "Can Your House Act Like a Giant Battery?",
+   "channel": "Engineering with Rosie",
+   "handle": "EngineeringwithRosie",
    "kind": "explainer"
   },
   {
@@ -100,10 +107,10 @@
    "kind": "explainer"
   },
   {
-   "id": "z7LQQ344CYk",
-   "title": "How Japan's Hot Springs Can Generate Electricity",
-   "channel": "Engineering with Rosie",
-   "handle": "EngineeringwithRosie",
+   "id": "cme2VeOmTWM",
+   "title": "The Insane Logistics of Jeddah Tower's SPIRE",
+   "channel": "The B1M",
+   "handle": "TheB1M",
    "kind": "explainer"
   },
   {
