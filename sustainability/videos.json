@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:42:38.213409+00:00",
+ "updated": "2026-12-31T19:00:14.204019+00:00",
  "videos": [
   {
    "id": "ynwO06nWgkg",
@@ -223,6 +223,13 @@
    "title": "Name That Infrastructure (Ep. 6) #shorts",
    "channel": "Practical Engineering",
    "handle": "PracticalEngineeringChannel",
+   "kind": "explainer"
+  },
+  {
+   "id": "RFd7dQanGw0",
+   "title": "Did I predict all of 2026's climate news?",
+   "channel": "Simon Clark",
+   "handle": "SimonClark",
    "kind": "explainer"
   },
   {
